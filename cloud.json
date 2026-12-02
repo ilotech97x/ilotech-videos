@@ -1,6 +1,6 @@
 {
- "dernier_passage": "2026-12-01T07:01:58-04:00",
+ "dernier_passage": "2026-12-02T02:50:45-04:00",
  "ok": false,
- "programmes": 1,
- "message": "youtube : You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day."
+ "programmes": 0,
+ "message": "'latin-1' codec can't encode character '\\ufeff' in position 7: ordinal not in range(256)"
 }
