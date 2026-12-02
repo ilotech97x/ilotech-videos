@@ -1317,6 +1317,54 @@
     "6ac823306a5c39ccb65921b2": "6b0ea9251aaeadf702c82fcb",
     "6ac823306a5c39ccb65921b2:story": "6b0ea9261aaeadf702c83005"
    }
+  },
+  "sk3-ilotech-code-sms": {
+   "date": "2026-12-03T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b109d896842936700aa1ce1",
+    "6ac8472a6a5c39ccb65aad3d": "6b109d89b5555591eda4ea74",
+    "6ac823306a5c39ccb65921b2": "6b109d8a9016108ad1fde200",
+    "6ac823306a5c39ccb65921b2:story": "6b109d8a37ad1221ca0a07ce"
+   }
+  },
+  "sk3-ilotech-pc-rame": {
+   "date": "2026-12-03T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b109d8b9a59a87abb3229cf",
+    "6ac8472a6a5c39ccb65aad3d": "6b109d8b6842936700aa1d7c",
+    "6ac823306a5c39ccb65921b2": "6b109d8b9016108ad1fde258",
+    "6ac823306a5c39ccb65921b2:story": "6b109d8c9a59a87abb322a30"
+   }
+  },
+  "sk3-ilotech-wifi-micro-ondes": {
+   "date": "2026-12-03T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b109d8d9a59a87abb322c50",
+    "6ac8472a6a5c39ccb65aad3d": "6b109d8d9a59a87abb322c9b",
+    "6ac823306a5c39ccb65921b2": "6b109d8eb5555591eda4ee13",
+    "6ac823306a5c39ccb65921b2:story": "6b109d8e9a59a87abb322d6b"
+   }
+  },
+  "sk3-sousou-cahier": {
+   "date": "2026-12-03T12:00:00-04:00",
+   "canaux": {
+    "6b0faa798541f09ecb16dd0c": "6b109d8f9a59a87abb322dea",
+    "6b0faa798541f09ecb16dd0c:story": "6b109d90b5555591eda4ef06"
+   }
+  },
+  "sk3-sousou-journal": {
+   "date": "2026-12-03T14:00:00-04:00",
+   "canaux": {
+    "6b0faa798541f09ecb16dd0c": "6b109d906842936700aa1fa8",
+    "6b0faa798541f09ecb16dd0c:story": "6b109d916842936700aa1fda"
+   }
+  },
+  "sk3-sousou-oubli": {
+   "date": "2026-12-03T16:00:00-04:00",
+   "canaux": {
+    "6b0faa798541f09ecb16dd0c": "6b109d916842936700aa20fb",
+    "6b0faa798541f09ecb16dd0c:story": "6b109d9231d76fbe66a50c88"
+   }
   }
  }
 }

@@ -394,3 +394,23 @@
 2026-12-02 01:08:33  Buffer : file pleine ou plus rien à programmer (26 contenus en ligne en réserve)
 2026-12-02 02:50:45  ERREUR : 'latin-1' codec can't encode character '\ufeff' in position 7: ordinal not in range(256)
 2026-12-02 02:51:26  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-12-02 18:36:56  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-02 18:36:56  ATTENTION : plus que 6 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-02 18:36:57  OK Buffer sk3-ilotech-code-sms → youtube le 03/12 06:00
+2026-12-02 18:36:57  OK Buffer sk3-ilotech-code-sms → tiktok le 03/12 06:00
+2026-12-02 18:36:58  OK Buffer sk3-ilotech-code-sms → instagram le 03/12 06:00
+2026-12-02 18:36:58  OK Buffer sk3-ilotech-code-sms → instagram story le 03/12 06:05
+2026-12-02 18:36:59  OK Buffer sk3-ilotech-pc-rame → youtube le 03/12 08:00
+2026-12-02 18:36:59  OK Buffer sk3-ilotech-pc-rame → tiktok le 03/12 08:00
+2026-12-02 18:36:59  OK Buffer sk3-ilotech-pc-rame → instagram le 03/12 08:00
+2026-12-02 18:37:00  OK Buffer sk3-ilotech-pc-rame → instagram story le 03/12 08:05
+2026-12-02 18:37:01  OK Buffer sk3-ilotech-wifi-micro-ondes → youtube le 03/12 10:00
+2026-12-02 18:37:01  OK Buffer sk3-ilotech-wifi-micro-ondes → tiktok le 03/12 10:00
+2026-12-02 18:37:02  OK Buffer sk3-ilotech-wifi-micro-ondes → instagram le 03/12 10:00
+2026-12-02 18:37:02  OK Buffer sk3-ilotech-wifi-micro-ondes → instagram story le 03/12 10:05
+2026-12-02 18:37:03  OK Buffer sk3-sousou-cahier → instagram le 03/12 12:00
+2026-12-02 18:37:04  OK Buffer sk3-sousou-cahier → instagram story le 03/12 12:05
+2026-12-02 18:37:04  OK Buffer sk3-sousou-journal → instagram le 03/12 14:00
+2026-12-02 18:37:05  OK Buffer sk3-sousou-journal → instagram story le 03/12 14:05
+2026-12-02 18:37:05  OK Buffer sk3-sousou-oubli → instagram le 03/12 16:00
+2026-12-02 18:37:06  OK Buffer sk3-sousou-oubli → instagram story le 03/12 16:05
