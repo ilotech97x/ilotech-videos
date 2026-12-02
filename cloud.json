@@ -1,6 +1,6 @@
 {
- "dernier_passage": "2026-12-02T02:50:45-04:00",
- "ok": false,
+ "dernier_passage": "2026-12-02T02:51:26-04:00",
+ "ok": true,
  "programmes": 0,
- "message": "'latin-1' codec can't encode character '\\ufeff' in position 7: ordinal not in range(256)"
+ "message": "ok"
 }
