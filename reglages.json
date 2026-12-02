@@ -1,0 +1,27 @@
+{
+ "heures": [
+  "06:00",
+  "08:00",
+  "10:00",
+  "12:00",
+  "14:00",
+  "16:00",
+  "19:00"
+ ],
+ "heures_video": [
+  "08:00",
+  "12:00",
+  "16:00",
+  "19:00"
+ ],
+ "services": [
+  "tiktok",
+  "youtube",
+  "instagram",
+  "facebook"
+ ],
+ "max_en_attente": 0,
+ "image_couverture_ms": 1500,
+ "url_hebergement": "https://raw.githubusercontent.com/ilotech97x/ilotech-videos/main",
+ "pause": "02/12 : pause demandée par Erwan (anciennes vidéos). Remettre max_en_attente à 10 pour relancer."
+}

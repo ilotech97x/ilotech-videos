@@ -1,0 +1,1322 @@
+{
+ "posts": {
+  "IloTech-Presentation-motion-design": {
+   "date": "2026-10-09T12:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac8648af07e682de6a19774",
+    "6ac8472a6a5c39ccb65aad3d": "6ac8648b7d9f9f330123bccf",
+    "6ac823306a5c39ccb65921b2": "6ac8648c987e694c3c3eeb39"
+   }
+  },
+  "01-RAM": {
+   "date": "2026-10-09T17:30:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac86e9604f06b2e8f7acd0c",
+    "6ac8472a6a5c39ccb65aad3d": "6ac86e9693f9e5101fe8f7f4",
+    "6ac823306a5c39ccb65921b2": "6ac86e9704f06b2e8f7acd3e"
+   }
+  },
+  "02-SSD": {
+   "date": "2026-10-09T19:30:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac86e989db755aaaac4afa2",
+    "6ac8472a6a5c39ccb65aad3d": "6ac86e997d9f9f33012577a6",
+    "6ac823306a5c39ccb65921b2": "6ac86e9a04f06b2e8f7acddb"
+   }
+  },
+  "03-GPU": {
+   "date": "2026-10-10T08:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac99a02b07d37ac9759cb03",
+    "6ac8472a6a5c39ccb65aad3d": "6ac99a05d9cab260a7ac414d",
+    "6ac823306a5c39ccb65921b2": "6ac99a0ab07d37ac9759cbd8"
+   }
+  },
+  "04-CPU": {
+   "date": "2026-10-10T12:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac99a0dc4de2d2b1210f65d",
+    "6ac8472a6a5c39ccb65aad3d": "6ac99a12bba9419ccbe8a1c4",
+    "6ac823306a5c39ccb65921b2": "6ac99a14f91f772d457aefd3",
+    "6aca4de46a5c39ccb6721c49": "6aca56c9f91f772d45999127"
+   }
+  },
+  "05-Wi-Fi": {
+   "date": "2026-10-10T14:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac99a19b07d37ac9759cd88",
+    "6ac8472a6a5c39ccb65aad3d": "6ac99a1eb07d37ac9759cf19",
+    "6ac823306a5c39ccb65921b2": "6ac99a21c4de2d2b1210f804",
+    "6aca4de46a5c39ccb6721c49": "6aca56cabba9419ccb07c592"
+   }
+  },
+  "06-UPS": {
+   "date": "2026-10-11T08:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac99a24d9cab260a7ac46e5",
+    "6ac8472a6a5c39ccb65aad3d": "6ac99a26c4de2d2b1210f84c",
+    "6ac823306a5c39ccb65921b2": "6ac99a2bc4de2d2b1210f8f8",
+    "6aca4de46a5c39ccb6721c49": "6aca56cbf91f772d45999199"
+   }
+  },
+  "07-Backup": {
+   "date": "2026-10-11T12:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac99a2df91f772d457af33e",
+    "6ac8472a6a5c39ccb65aad3d": "6ac99a48f91f772d457af5ba",
+    "6ac823306a5c39ccb65921b2": "6ac99a4bd9cab260a7ac4bfc",
+    "6aca4de46a5c39ccb6721c49": "6aca56ccbba9419ccb07c5f6"
+   }
+  },
+  "08-Carte-mere": {
+   "date": "2026-10-11T14:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac99a51bba9419ccbe8a770",
+    "6ac8472a6a5c39ccb65aad3d": "6ac99a56bba9419ccbe8a804",
+    "6ac823306a5c39ccb65921b2": "6ac99a57ed92ed8fa5b385d1",
+    "6aca4de46a5c39ccb6721c49": "6aca56cdf91f772d45999201"
+   }
+  },
+  "09-Ventilo": {
+   "date": "2026-10-12T08:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac99a59f91f772d457af710",
+    "6ac8472a6a5c39ccb65aad3d": "6ac99a5ced92ed8fa5b3863e",
+    "6ac823306a5c39ccb65921b2": "6ac99a5fd9cab260a7ac4f79",
+    "6aca4de46a5c39ccb6721c49": "6aca56ceed92ed8fa5d21e68"
+   }
+  },
+  "10-Cle-USB": {
+   "date": "2026-10-12T12:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac9a43cc4de2d2b1212556b",
+    "6ac8472a6a5c39ccb65aad3d": "6ac9a43ded92ed8fa5b4c96e",
+    "6ac823306a5c39ccb65921b2": "6ac9a440bba9419ccbe9d46c",
+    "6aca4de46a5c39ccb6721c49": "6aca56cfc4de2d2b122f8192"
+   }
+  },
+  "c-321": {
+   "date": "2026-10-12T14:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac9a48eed92ed8fa5b4d861",
+    "6ac8472a6a5c39ccb65aad3d": "6ac9a48fed92ed8fa5b4d88a",
+    "6ac823306a5c39ccb65921b2": "6ac9a490bba9419ccbe9e40b"
+   }
+  },
+  "c-chaleur": {
+   "date": "2026-10-13T08:00:00-04:00",
+   "canaux": {
+    "6ac847b16a5c39ccb65ab087": "6ac9a4a9b07d37ac975b2a9d",
+    "6ac8472a6a5c39ccb65aad3d": "6ac9a4aac4de2d2b12126821",
+    "6ac823306a5c39ccb65921b2": "6ac9a4abf91f772d457c4e5c"
+   }
+  },
+  "11-Imprimante": {
+   "date": "2026-10-13T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6aca5785c4de2d2b122f9fab",
+    "6ac8472a6a5c39ccb65aad3d": "6aca5786f91f772d4599afad",
+    "6ac823306a5c39ccb65921b2": "6aca5787f91f772d4599afff"
+   }
+  },
+  "c-commerce": {
+   "date": "2026-10-13T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6aca6364d9cab260a7cd56d8",
+    "6ac823306a5c39ccb65921b2": "6aca6364c4de2d2b1231e84a"
+   }
+  },
+  "12-Ecran": {
+   "date": "2026-10-13T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6acba6d6d9cab260a70020c0",
+    "6ac8472a6a5c39ccb65aad3d": "6acba6d7c4de2d2b126591f2",
+    "6ac823306a5c39ccb65921b2": "6acba6d7f91f772d45d0187a"
+   }
+  },
+  "c-arnaque-annonce": {
+   "date": "2026-10-12T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6accbd4432da9d8379e99931",
+    "6ac823306a5c39ccb65921b2": "6accbd445e4f8c08a6f7deb6"
+   }
+  },
+  "v-vf-arnaques": {
+   "date": "2026-10-12T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6accbda052632410b3db8cfa",
+    "6ac8472a6a5c39ccb65aad3d": "6accbda032da9d8379e9aeba",
+    "6ac823306a5c39ccb65921b2": "6accbda10b1f16abcb03964d"
+   }
+  },
+  "t-pov-reparateur": {
+   "date": "2026-10-12T18:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6accbdf832da9d8379ea012e",
+    "6ac8472a6a5c39ccb65aad3d": "6accbdf852632410b3dbd09a",
+    "6ac823306a5c39ccb65921b2": "6accbdf95e4f8c08a6f82178"
+   }
+  },
+  "c-imprimante": {
+   "date": "2026-10-14T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6acd667f5229b40e868572de",
+    "6ac823306a5c39ccb65921b2": "6acd66809f22b96ae7e6c945"
+   }
+  },
+  "13-Webcam": {
+   "date": "2026-10-14T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6acd66825462be2e90290e5a",
+    "6ac8472a6a5c39ccb65aad3d": "6acd66839f22b96ae7e6d14e",
+    "6ac823306a5c39ccb65921b2": "6acd66855462be2e90290fa2"
+   }
+  },
+  "14-Ethernet": {
+   "date": "2026-10-14T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6acd66869f22b96ae7e6d22b",
+    "6ac8472a6a5c39ccb65aad3d": "6acd66875229b40e86857c74",
+    "6ac823306a5c39ccb65921b2": "6acd66889f22b96ae7e6d3b7"
+   }
+  },
+  "c-mdp": {
+   "date": "2026-10-14T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6acd669baec88be081e7b400",
+    "6ac823306a5c39ccb65921b2": "6acd669c3d6121df4032711f"
+   }
+  },
+  "15-Repeteur": {
+   "date": "2026-10-14T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6acd66ef5462be2e90293126",
+    "6ac8472a6a5c39ccb65aad3d": "6acd66f0c210c8c6dd3cb719",
+    "6ac823306a5c39ccb65921b2": "6acd66f05462be2e90293179"
+   }
+  },
+  "c-mises-a-jour": {
+   "date": "2026-10-15T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6acd66fc5462be2e902934f3",
+    "6ac823306a5c39ccb65921b2": "6acd66fcc210c8c6dd3cba1e"
+   }
+  },
+  "16-Camera": {
+   "date": "2026-10-15T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6aceac2f633a18cf6f9dc9ba",
+    "6ac8472a6a5c39ccb65aad3d": "6aceac30e1e0834205209f2d",
+    "6ac823306a5c39ccb65921b2": "6aceac32633a18cf6f9dca18"
+   }
+  },
+  "17-Terminal-CB": {
+   "date": "2026-10-15T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6aceacdde1e083420520c5f6",
+    "6ac8472a6a5c39ccb65aad3d": "6aceacdee1e083420520c628",
+    "6ac823306a5c39ccb65921b2": "6aceacdeef524ddfded94829"
+   }
+  },
+  "c-nouveau-pc": {
+   "date": "2026-10-15T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6aceacfb633a18cf6f9df61c",
+    "6ac823306a5c39ccb65921b2": "6aceacfc8aad5a1259dc247f"
+   }
+  },
+  "c-eau": {
+   "date": "2026-10-15T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6aceadf956d9442508d34834",
+    "6ac8472a6a5c39ccb65aad3d": "6aceadfaff89b135fa4648e4",
+    "6ac823306a5c39ccb65921b2": "6aceadfb86f45bafd9ace9c7"
+   }
+  },
+  "c-orages": {
+   "date": "2026-10-16T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6acf6ae30708b0daf40da621",
+    "6ac823306a5c39ccb65921b2": "6acf6ae40708b0daf40da649"
+   }
+  },
+  "c-faux-support": {
+   "date": "2026-10-16T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad00ac5b4f6f7dae68d3748",
+    "6ac8472a6a5c39ccb65aad3d": "6ad00ac6392879e02353bad0",
+    "6ac823306a5c39ccb65921b2": "6ad00ac7392879e02353bb01"
+   }
+  },
+  "c-raccourcis": {
+   "date": "2026-10-16T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad00bafcf4828067a35c273",
+    "6ac8472a6a5c39ccb65aad3d": "6ad00bb0cf4828067a35c29e",
+    "6ac823306a5c39ccb65921b2": "6ad00bb1392879e02353f221"
+   }
+  },
+  "c-pc-lent": {
+   "date": "2026-10-16T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad00bc5d9430f324aeb6253",
+    "6ac823306a5c39ccb65921b2": "6ad00bc6d9430f324aeb627c"
+   }
+  },
+  "c-sms-colis": {
+   "date": "2026-10-16T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad00ca0d9430f324aeb849d",
+    "6ac8472a6a5c39ccb65aad3d": "6ad00ca1b4f6f7dae68d85fa",
+    "6ac823306a5c39ccb65921b2": "6ad00ca1392879e02354117d"
+   }
+  },
+  "c-wifi-box": {
+   "date": "2026-10-17T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad164d7a82f34dbe1389366",
+    "6ac823306a5c39ccb65921b2": "6ad164d89597cd166259ad59"
+   }
+  },
+  "c-vf-pc": {
+   "date": "2026-10-17T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad1660f4ed7d375a437b5b0",
+    "6ac8472a6a5c39ccb65aad3d": "6ad16610fb64fffcf1a64b53",
+    "6ac823306a5c39ccb65921b2": "6ad16611a82f34dbe138e47c"
+   }
+  },
+  "c-vf-telephone": {
+   "date": "2026-10-17T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad168239597cd16625a849d",
+    "6ac8472a6a5c39ccb65aad3d": "6ad168249597cd16625a84c9",
+    "6ac823306a5c39ccb65921b2": "6ad16825e991a49db3bc35f8"
+   }
+  },
+  "c4-cyber-tpe": {
+   "date": "2026-10-17T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad16838e991a49db3bc3804",
+    "6ac823306a5c39ccb65921b2": "6ad16839a82f34dbe13966cc"
+   }
+  },
+  "c-virus": {
+   "date": "2026-10-17T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad168f6fb64fffcf1a6fc5e",
+    "6ac8472a6a5c39ccb65aad3d": "6ad168f7a82f34dbe13989ef",
+    "6ac823306a5c39ccb65921b2": "6ad168f84ed7d375a43858b4"
+   }
+  },
+  "c4-reseau-pro": {
+   "date": "2026-10-18T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad27af472d3b743708f8c14",
+    "6ac823306a5c39ccb65921b2": "6ad27af5a060272a757d03a5"
+   }
+  },
+  "p-photos-orage": {
+   "date": "2026-10-18T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad41a11e272c4918faae20c",
+    "6ac8472a6a5c39ccb65aad3d": "6ad41a150b0d72757aff9ee8",
+    "6ac823306a5c39ccb65921b2": "6ad41a190b0d72757affa6e5"
+   }
+  },
+  "t-avis-impopulaire": {
+   "date": "2026-10-18T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad27d3b7aeb2cc623c281e6",
+    "6ac8472a6a5c39ccb65aad3d": "6ad27d3c6e85c9372f3bdd7f",
+    "6ac823306a5c39ccb65921b2": "6ad27d3d346e510ac44f2c47"
+   }
+  },
+  "c4-revendre": {
+   "date": "2026-10-18T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad27d4a4722f643ada4d2ed",
+    "6ac823306a5c39ccb65921b2": "6ad27d4b7aeb2cc623c28318"
+   }
+  },
+  "t-batterie-portable": {
+   "date": "2026-10-18T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad379f50a208cb32321381c",
+    "6ac8472a6a5c39ccb65aad3d": "6ad379f50b0d72757adba091",
+    "6ac823306a5c39ccb65921b2": "6ad379f6ae173d6e00ba8635"
+   }
+  },
+  "c4-smart-tv": {
+   "date": "2026-10-19T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad37a0a0a208cb323213b68",
+    "6ac823306a5c39ccb65921b2": "6ad37a0a0a208cb323213bc8"
+   }
+  },
+  "t-camera-maison": {
+   "date": "2026-10-19T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad594258206df0c0fb034b5",
+    "6ac8472a6a5c39ccb65aad3d": "6ad59426938409f1d0fa8dd5",
+    "6ac823306a5c39ccb65921b2": "6ad594280b0d72757a4dd668"
+   }
+  },
+  "t-cyclone": {
+   "date": "2026-10-19T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad595420b0d72757a4e0230",
+    "6ac8472a6a5c39ccb65aad3d": "6ad59544ae173d6e002d3b0a",
+    "6ac823306a5c39ccb65921b2": "6ad59545ae173d6e002d3b7d"
+   }
+  },
+  "i-cle-usb": {
+   "date": "2026-10-19T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad5c303ee362c356946f912",
+    "6ac823306a5c39ccb65921b2": "6ad5c304e4ecf041eaa8829e"
+   }
+  },
+  "b-wifi-barres": {
+   "date": "2026-10-19T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad59646769b457934ef9c31",
+    "6ac8472a6a5c39ccb65aad3d": "6ad59648938409f1d0fb0228",
+    "6ac823306a5c39ccb65921b2": "6ad59649769b457934ef9cab"
+   }
+  },
+  "i-cyclone-quiz": {
+   "date": "2026-10-20T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad5c7ceaa3b6d94b207fbc8",
+    "6ac823306a5c39ccb65921b2": "6ad5c7cfe4ecf041eaa99a6a"
+   }
+  },
+  "d-orage-pc": {
+   "date": "2026-10-20T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad5c7bc38c1835cd4437132",
+    "6ac8472a6a5c39ccb65aad3d": "6ad5c7bdfe198605b4cf4fa7",
+    "6ac823306a5c39ccb65921b2": "6ad5c7be38c1835cd44371ce"
+   }
+  },
+  "k-qr-piege": {
+   "date": "2026-10-20T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad5b75c38c1835cd43f3456",
+    "6ac8472a6a5c39ccb65aad3d": "6ad5b761fe198605b4cb1b8c",
+    "6ac823306a5c39ccb65921b2": "6ad5b764fe198605b4cb1c96"
+   }
+  },
+  "i-pov-onglets": {
+   "date": "2026-10-20T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad561f0769b457934e5fa9d",
+    "6ac823306a5c39ccb65921b2": "6ad561f0938409f1d0f1cab3"
+   }
+  },
+  "p-mot-de-passe": {
+   "date": "2026-10-20T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad5ba16aa3b6d94b204c317",
+    "6ac8472a6a5c39ccb65aad3d": "6ad5ba17fe198605b4cbd729",
+    "6ac823306a5c39ccb65921b2": "6ad5ba19fe198605b4cbd784"
+   }
+  },
+  "c-321-diapo": {
+   "date": "2026-10-20T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad64db2067ea837fe33ca30",
+    "6ac8472a6a5c39ccb65aad3d": "6ad64db30fd6b6c1b97158a8",
+    "6ac823306a5c39ccb65921b2": "6ad64db3067ea837fe33ca7e"
+   }
+  },
+  "t-association": {
+   "date": "2026-10-21T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad64db4d08938c2fa2f365c",
+    "6ac823306a5c39ccb65921b2": "6ad64db4067ea837fe33cad1"
+   }
+  },
+  "f-commerces": {
+   "date": "2026-10-21T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad64db5408d925d996f4711",
+    "6ac8472a6a5c39ccb65aad3d": "6ad64db5d08938c2fa2f376d",
+    "6ac823306a5c39ccb65921b2": "6ad64db6067ea837fe33cb40"
+   }
+  },
+  "i-quiz-mdp": {
+   "date": "2026-10-21T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad6beffe9c669def5e3544b",
+    "6ac823306a5c39ccb65921b2": "6ad6bf009d034d7aedd069b7"
+   }
+  },
+  "vu-batterie": {
+   "date": "2026-10-21T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad6bf002fcafd0f1844c22b",
+    "6ac8472a6a5c39ccb65aad3d": "6ad6bf01b81183413da7b99c",
+    "6ac823306a5c39ccb65921b2": "6ad6bf01b81183413da7b9d6"
+   }
+  },
+  "t-black-friday": {
+   "date": "2026-10-21T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad785dfc0ca8da7dc1312f4",
+    "6ac823306a5c39ccb65921b2": "6ad785dfc0ca8da7dc13131e"
+   }
+  },
+  "x-cable-martinique": {
+   "date": "2026-10-21T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad785e0320b0e4fc6aaf755",
+    "6ac8472a6a5c39ccb65aad3d": "6ad785e11b735549d7a7c7c0",
+    "6ac823306a5c39ccb65921b2": "6ad785e24e5218a908986220"
+   }
+  },
+  "c-arnaque-annonce-diapo": {
+   "date": "2026-10-21T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad80a8fe591f1f2d27c5413",
+    "6ac8472a6a5c39ccb65aad3d": "6ad80a90aff466fe09f49840",
+    "6ac823306a5c39ccb65921b2": "6ad80a90d894396f66bb62d3"
+   }
+  },
+  "i-quiz-ram": {
+   "date": "2026-10-22T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad80a91e591f1f2d27c544b",
+    "6ac823306a5c39ccb65921b2": "6ad80a919fdbc474fbf31876"
+   }
+  },
+  "f-depannage": {
+   "date": "2026-10-22T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad80a9250009d9e95ffb068",
+    "6ac8472a6a5c39ccb65aad3d": "6ad80a92db7d8198213a566f",
+    "6ac823306a5c39ccb65921b2": "6ad80a93e591f1f2d27c547d"
+   }
+  },
+  "i-services": {
+   "date": "2026-10-22T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad80a93d894396f66bb6343",
+    "6ac823306a5c39ccb65921b2": "6ad80a93db7d8198213a5699"
+   }
+  },
+  "v-vf-wifi": {
+   "date": "2026-10-22T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad8da600fd9d0bd3959b6c6",
+    "6ac8472a6a5c39ccb65aad3d": "6ad8da61d7ec68457b6b345b",
+    "6ac823306a5c39ccb65921b2": "6ad8da61ee069bfcd2351a0c"
+   }
+  },
+  "i-ssd": {
+   "date": "2026-10-22T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad8da62d7ec68457b6b34f9",
+    "6ac823306a5c39ccb65921b2": "6ad8da62d7ec68457b6b3541"
+   }
+  },
+  "vu-cloud": {
+   "date": "2026-10-22T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad8da630fd9d0bd3959b7e3",
+    "6ac8472a6a5c39ccb65aad3d": "6ad8da63d7ec68457b6b3587",
+    "6ac823306a5c39ccb65921b2": "6ad8da640fd9d0bd3959b838"
+   }
+  },
+  "x-pc-lent": {
+   "date": "2026-10-22T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad95ce3deacf5d253228f3b",
+    "6ac8472a6a5c39ccb65aad3d": "6ad95ce3b086d40f57283a90",
+    "6ac823306a5c39ccb65921b2": "6ad95ce4b086d40f57283ac3"
+   }
+  },
+  "t-etudiant": {
+   "date": "2026-10-23T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad95ce4b086d40f57283af5",
+    "6ac823306a5c39ccb65921b2": "6ad95ce5deacf5d253228f98"
+   }
+  },
+  "c-chaleur-diapo": {
+   "date": "2026-10-23T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ad95ce5b086d40f57283b1f",
+    "6ac8472a6a5c39ccb65aad3d": "6ad95ce6b086d40f57283b4c",
+    "6ac823306a5c39ccb65921b2": "6ad95ce67dadc432f7323078"
+   }
+  },
+  "i-wifi-astuce": {
+   "date": "2026-10-23T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ad95ce7b086d40f57283b77",
+    "6ac823306a5c39ccb65921b2": "6ad95ce7b086d40f57283bcc"
+   }
+  },
+  "f-donnees": {
+   "date": "2026-10-23T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ada2bcfeb1348c17ac792ee",
+    "6ac8472a6a5c39ccb65aad3d": "6ada2bcfeb1348c17ac7932d",
+    "6ac823306a5c39ccb65921b2": "6ada2bd01cc831fdc3c5802b"
+   }
+  },
+  "i-wifi-qr": {
+   "date": "2026-10-23T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6ada2bd0a6a09108d272831d",
+    "6ac823306a5c39ccb65921b2": "6ada2bd0f09f431dcae661e4"
+   }
+  },
+  "v4-avis-cable": {
+   "date": "2026-10-23T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ada2bd11cc831fdc3c58061",
+    "6ac8472a6a5c39ccb65aad3d": "6ada2bd1e8cca8cdcc5b799c",
+    "6ac823306a5c39ccb65921b2": "6ada2bd2e8cca8cdcc5b79fc"
+   }
+  },
+  "vu-mot-de-passe": {
+   "date": "2026-10-23T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adaae5ecc1b7cdc08c2e858",
+    "6ac8472a6a5c39ccb65aad3d": "6adaae5f9ef33e7811ae0c29",
+    "6ac823306a5c39ccb65921b2": "6adaae5f1dc335d347e7e62c"
+   }
+  },
+  "i-win-v": {
+   "date": "2026-10-24T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6adaae60d447d56a646c86ad",
+    "6ac823306a5c39ccb65921b2": "6adaae60cc1b7cdc08c2e882"
+   }
+  },
+  "x-whatsapp-vole": {
+   "date": "2026-10-24T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adaae611dc335d347e7e685",
+    "6ac8472a6a5c39ccb65aad3d": "6adaae61535235087b73c980",
+    "6ac823306a5c39ccb65921b2": "6adaae621dc335d347e7e6b7"
+   }
+  },
+  "i4-voiture-soleil": {
+   "date": "2026-10-24T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6adaae62535235087b73c9ac",
+    "6ac823306a5c39ccb65921b2": "6adaae621dc335d347e7e6ea"
+   }
+  },
+  "c-commerce-diapo": {
+   "date": "2026-10-24T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adb7ba36fe59a6ed27fb30e",
+    "6ac8472a6a5c39ccb65aad3d": "6adb7ba391ffb6bdb08f4439",
+    "6ac823306a5c39ccb65921b2": "6adb7ba46fe59a6ed27fb38f"
+   }
+  },
+  "i4-win-point": {
+   "date": "2026-10-24T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6adb7ba46bf37011a381289a",
+    "6ac823306a5c39ccb65921b2": "6adb7ba57af932dee4e94824"
+   }
+  },
+  "f-pc-gamer": {
+   "date": "2026-10-24T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adb7ba5ce9fbd2e3b53eb77",
+    "6ac8472a6a5c39ccb65aad3d": "6adb7ba66bf37011a38128de",
+    "6ac823306a5c39ccb65921b2": "6adb7ba66fe59a6ed27fb432"
+   }
+  },
+  "v4-clients-croient": {
+   "date": "2026-10-24T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adc01610b5343d0705a04dd",
+    "6ac8472a6a5c39ccb65aad3d": "6adc0161bd33ce99c3fa473e",
+    "6ac823306a5c39ccb65921b2": "6adc0161bd33ce99c3fa476a"
+   }
+  },
+  "t-teletravail": {
+   "date": "2026-10-25T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6adc01620b5343d0705a052f",
+    "6ac823306a5c39ccb65921b2": "6adc01626887a2efc18fb19f"
+   }
+  },
+  "vu-pc-chauffe": {
+   "date": "2026-10-25T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adc0163e4be8a4d86327602",
+    "6ac8472a6a5c39ccb65aad3d": "6adc0163bd33ce99c3fa479c",
+    "6ac823306a5c39ccb65921b2": "6adc01636887a2efc18fb1cb"
+   }
+  },
+  "c-imprimante-diapo": {
+   "date": "2026-10-25T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adc01643d5b27036b5c7b10",
+    "6ac8472a6a5c39ccb65aad3d": "6adc01640b5343d0705a0564",
+    "6ac823306a5c39ccb65921b2": "6adc01658b3d437ddc930957"
+   }
+  },
+  "f-securite": {
+   "date": "2026-10-25T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adcbb12e4be8a4d866130b6",
+    "6ac8472a6a5c39ccb65aad3d": "6adcbb12e4be8a4d8661311b",
+    "6ac823306a5c39ccb65921b2": "6adcbb138b3d437ddcc145d0"
+   }
+  },
+  "v4-controle-parental": {
+   "date": "2026-10-25T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adcbb14e4be8a4d866131cd",
+    "6ac8472a6a5c39ccb65aad3d": "6adcbb150b5343d07088304e",
+    "6ac823306a5c39ccb65921b2": "6adcbb15bd33ce99c3280686"
+   }
+  },
+  "vu-photo-binaire": {
+   "date": "2026-10-25T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6adcbb160b5343d07088316f",
+    "6ac8472a6a5c39ccb65aad3d": "6adcbb17bd33ce99c328078c",
+    "6ac823306a5c39ccb65921b2": "6adcbb176887a2efc1bda0e4"
+   }
+  },
+  "c-mdp-diapo": {
+   "date": "2026-10-25T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6add4c5e0b5343d070ab0869",
+    "6ac8472a6a5c39ccb65aad3d": "6add4c5fe4be8a4d86838b9b",
+    "6ac823306a5c39ccb65921b2": "6add4c5f3d5b27036bac2129"
+   }
+  },
+  "f-wifi": {
+   "date": "2026-10-26T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6add4c60e4be8a4d86838be6",
+    "6ac8472a6a5c39ccb65aad3d": "6add4c610b5343d070ab08b6",
+    "6ac823306a5c39ccb65921b2": "6add4c61e4be8a4d86838c12"
+   }
+  },
+  "v4-gens-qui": {
+   "date": "2026-10-26T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6add4c620b5343d070ab090d",
+    "6ac8472a6a5c39ccb65aad3d": "6add4c628b3d437ddce4832b",
+    "6ac823306a5c39ccb65921b2": "6add4c63e4be8a4d86838c3e"
+   }
+  },
+  "vu-wifi": {
+   "date": "2026-10-26T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6add4c640b5343d070ab0955",
+    "6ac8472a6a5c39ccb65aad3d": "6add4c658b3d437ddce48369",
+    "6ac823306a5c39ccb65921b2": "6add4c653d5b27036bac219b"
+   }
+  },
+  "pa-tele-pubs": {
+   "date": "2026-10-28T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae18e6f1b33b85d1be6af08",
+    "6ac8472a6a5c39ccb65aad3d": "6ae18e6f56ec3750d2565122",
+    "6ac823306a5c39ccb65921b2": "6ae18e70b1bf2d292db86fe4",
+    "6ac823306a5c39ccb65921b2:story": "6ae18e71204613d2f1460c83"
+   }
+  },
+  "f-tele": {
+   "date": "2026-10-28T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae18e721aac2b225f7f060f",
+    "6ac8472a6a5c39ccb65aad3d": "6ae18e73a48463c227584e55",
+    "6ac823306a5c39ccb65921b2": "6ae18e731aac2b225f7f07d2",
+    "6ac823306a5c39ccb65921b2:story": "6ae18e74a48463c227585180"
+   }
+  },
+  "c-mises-a-jour-diapo": {
+   "date": "2026-10-28T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae18e741b33b85d1be6b303",
+    "6ac8472a6a5c39ccb65aad3d": "6ae18e75204613d2f1460d39",
+    "6ac823306a5c39ccb65921b2": "6ae18e76b1bf2d292db87d72",
+    "6ac823306a5c39ccb65921b2:story": "6ae18e761aac2b225f7f0853"
+   }
+  },
+  "v4-montage-pc": {
+   "date": "2026-10-28T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae18e7756ec3750d2565283",
+    "6ac8472a6a5c39ccb65aad3d": "6ae18e78204613d2f1460f8b",
+    "6ac823306a5c39ccb65921b2": "6ae18e78b1bf2d292db87ed1",
+    "6ac823306a5c39ccb65921b2:story": "6ae18e7956ec3750d2565310"
+   }
+  },
+  "c-nouveau-pc-diapo": {
+   "date": "2026-10-28T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae18e7a1aac2b225f7f0bdc",
+    "6ac8472a6a5c39ccb65aad3d": "6ae18e7ab1bf2d292db87f09",
+    "6ac823306a5c39ccb65921b2": "6ae18e7bb1bf2d292db87f3b",
+    "6ac823306a5c39ccb65921b2:story": "6ae18e7b1aac2b225f7f0c26"
+   }
+  },
+  "t-maman-numero": {
+   "date": "2026-10-28T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae226abc867e35d50ba7268",
+    "6ac8472a6a5c39ccb65aad3d": "6ae226ac506fff4c6330b3b5",
+    "6ac823306a5c39ccb65921b2": "6ae226aca557fadd216905b5",
+    "6ac823306a5c39ccb65921b2:story": "6ae226ad506fff4c6330b3f0"
+   }
+  },
+  "v4-sauvegarde-tel": {
+   "date": "2026-10-28T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae226aebf52775abae18f2b",
+    "6ac8472a6a5c39ccb65aad3d": "6ae226ae296935229999f8e2",
+    "6ac823306a5c39ccb65921b2": "6ae226af296935229999f91b",
+    "6ac823306a5c39ccb65921b2:story": "6ae226afc867e35d50ba7391"
+   }
+  },
+  "c-orages-diapo": {
+   "date": "2026-10-29T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae226b1296935229999f972",
+    "6ac8472a6a5c39ccb65aad3d": "6ae226b1a557fadd216906c2",
+    "6ac823306a5c39ccb65921b2": "6ae226b2ac0d79d7033ecbf0",
+    "6ac823306a5c39ccb65921b2:story": "6ae226b3bf52775abae1922b"
+   }
+  },
+  "t-on-m-appelle": {
+   "date": "2026-10-29T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae226b4a557fadd21690738",
+    "6ac8472a6a5c39ccb65aad3d": "6ae226b4506fff4c6330b598",
+    "6ac823306a5c39ccb65921b2": "6ae226b5c867e35d50ba7493",
+    "6ac823306a5c39ccb65921b2:story": "6ae226b5c867e35d50ba74df"
+   }
+  },
+  "v4-vf-cyber": {
+   "date": "2026-10-29T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae2a71542598d490d7b8140",
+    "6ac8472a6a5c39ccb65aad3d": "6ae2a715411377cb91aefd96",
+    "6ac823306a5c39ccb65921b2": "6ae2a716cc91be5434c04541",
+    "6ac823306a5c39ccb65921b2:story": "6ae2a71604f348da400414c8"
+   }
+  },
+  "c-pc-lent-diapo": {
+   "date": "2026-10-29T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae2a7177d94db46db2c10a1",
+    "6ac8472a6a5c39ccb65aad3d": "6ae2a71804f348da4004151e",
+    "6ac823306a5c39ccb65921b2": "6ae2a718411377cb91aefdec",
+    "6ac823306a5c39ccb65921b2:story": "6ae2a7197a72c9efac0f2f9e"
+   }
+  },
+  "t-parents": {
+   "date": "2026-10-29T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae2a7197a72c9efac0f2fca",
+    "6ac8472a6a5c39ccb65aad3d": "6ae2a71a7a72c9efac0f3017",
+    "6ac823306a5c39ccb65921b2": "6ae2a71a04f348da40041592",
+    "6ac823306a5c39ccb65921b2:story": "6ae2a71b411377cb91aefe7a"
+   }
+  },
+  "v4-vf-donnees": {
+   "date": "2026-10-29T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae37bfcd0477c3f9f6c25c0",
+    "6ac8472a6a5c39ccb65aad3d": "6ae37bfdd0477c3f9f6c264e",
+    "6ac823306a5c39ccb65921b2": "6ae37bfdd0477c3f9f6c26dc",
+    "6ac823306a5c39ccb65921b2:story": "6ae37bfee21785fad76a14b3"
+   }
+  },
+  "c-wifi-box-diapo": {
+   "date": "2026-10-29T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae37bff145e9f24d457b823",
+    "6ac8472a6a5c39ccb65aad3d": "6ae37bff3361c982e45d54af",
+    "6ac823306a5c39ccb65921b2": "6ae37c00145e9f24d457b957",
+    "6ac823306a5c39ccb65921b2:story": "6ae37c01a23f0986fe05b70e"
+   }
+  },
+  "t-pc-gamer": {
+   "date": "2026-10-30T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae37c02e21785fad76a16a9",
+    "6ac8472a6a5c39ccb65aad3d": "6ae37c023361c982e45d5664",
+    "6ac823306a5c39ccb65921b2": "6ae37c03e21785fad76a17bd",
+    "6ac823306a5c39ccb65921b2:story": "6ae37c033361c982e45d56e5"
+   }
+  },
+  "v4-vf-tv-console": {
+   "date": "2026-10-30T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae37c04d0477c3f9f6c2c93",
+    "6ac8472a6a5c39ccb65aad3d": "6ae37c05145e9f24d457bc30",
+    "6ac823306a5c39ccb65921b2": "6ae37c05145e9f24d457beab",
+    "6ac823306a5c39ccb65921b2:story": "6ae37c06a23f0986fe05bcb5"
+   }
+  },
+  "c4-cyber-tpe-diapo": {
+   "date": "2026-10-30T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae3faeea83a7fb63c8c1605",
+    "6ac8472a6a5c39ccb65aad3d": "6ae3faee4b8768bfb2d48361",
+    "6ac823306a5c39ccb65921b2": "6ae3faef4b8768bfb2d4838f",
+    "6ac823306a5c39ccb65921b2:story": "6ae3faefba1ca51fd3ed75cc"
+   }
+  },
+  "v4-wifi-terrasse": {
+   "date": "2026-10-30T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae3faf06385db216a1cb381",
+    "6ac8472a6a5c39ccb65aad3d": "6ae3faf02782e7f331c8938d",
+    "6ac823306a5c39ccb65921b2": "6ae3faf1a83a7fb63c8c1700",
+    "6ac823306a5c39ccb65921b2:story": "6ae3faf24b8768bfb2d48434"
+   }
+  },
+  "c4-reseau-pro-diapo": {
+   "date": "2026-10-30T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae3faf2a83a7fb63c8c17a5",
+    "6ac8472a6a5c39ccb65aad3d": "6ae3faf3ba1ca51fd3ed76fa",
+    "6ac823306a5c39ccb65921b2": "6ae3faf32782e7f331c895fc",
+    "6ac823306a5c39ccb65921b2:story": "6ae3faf456e01b97637f6ecb"
+   }
+  },
+  "t-sans-me-dire": {
+   "date": "2026-10-30T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae4c9dd98505e7f5221fb40",
+    "6ac8472a6a5c39ccb65aad3d": "6ae4c9dea351214acf9a00b7",
+    "6ac823306a5c39ccb65921b2": "6ae4c9de98505e7f5221fb8c",
+    "6ac823306a5c39ccb65921b2:story": "6ae4c9dfcd8290b9b9ff0462"
+   }
+  },
+  "c4-revendre-diapo": {
+   "date": "2026-10-30T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae4c9df260ad0ee5bb9e4ff",
+    "6ac8472a6a5c39ccb65aad3d": "6ae4c9e0a351214acf9a0138",
+    "6ac823306a5c39ccb65921b2": "6ae4c9e098505e7f5221fc23",
+    "6ac823306a5c39ccb65921b2:story": "6ae4c9e110a950f137321952"
+   }
+  },
+  "t-telephone-plein": {
+   "date": "2026-10-31T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae4c9e1260ad0ee5bb9e53e",
+    "6ac8472a6a5c39ccb65aad3d": "6ae4c9e12a4d923bf40c246f",
+    "6ac823306a5c39ccb65921b2": "6ae4c9e2260ad0ee5bb9e5ab",
+    "6ac823306a5c39ccb65921b2:story": "6ae4c9e2a351214acf9a01f8"
+   }
+  },
+  "c4-smart-tv-diapo": {
+   "date": "2026-10-31T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae4c9e32a4d923bf40c24ce",
+    "6ac8472a6a5c39ccb65aad3d": "6ae4c9e398505e7f5221fd0d",
+    "6ac823306a5c39ccb65921b2": "6ae4c9e498505e7f5221fd45",
+    "6ac823306a5c39ccb65921b2:story": "6ae4c9e4a351214acf9a026b"
+   }
+  },
+  "t-association-diapo": {
+   "date": "2026-10-31T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae547baa1145743497d7741",
+    "6ac8472a6a5c39ccb65aad3d": "6ae547bbb84259308bb08687",
+    "6ac823306a5c39ccb65921b2": "6ae547bb406ab8a018925b32",
+    "6ac823306a5c39ccb65921b2:story": "6ae547bc1891472093aa6098"
+   }
+  },
+  "t-wifi-invites": {
+   "date": "2026-10-31T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae547bdb84259308bb086d0",
+    "6ac8472a6a5c39ccb65aad3d": "6ae547bd1891472093aa60cd",
+    "6ac823306a5c39ccb65921b2": "6ae547be406ab8a018925ba1",
+    "6ac823306a5c39ccb65921b2:story": "6ae547bea1145743497d77c0"
+   }
+  },
+  "t-black-friday-diapo": {
+   "date": "2026-10-31T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae547bfb84259308bb08722",
+    "6ac8472a6a5c39ccb65aad3d": "6ae547bfa1145743497d781d",
+    "6ac823306a5c39ccb65921b2": "6ae547c0ceb491e585cfb1ef",
+    "6ac823306a5c39ccb65921b2:story": "6ae547c0b84259308bb08760"
+   }
+  },
+  "t-etudiant-diapo": {
+   "date": "2026-10-31T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae60e0af0984eef33195f60",
+    "6ac8472a6a5c39ccb65aad3d": "6ae60e0b21c807e9d5700b08",
+    "6ac823306a5c39ccb65921b2": "6ae60e0b1ee172cd6dad07dc",
+    "6ac823306a5c39ccb65921b2:story": "6ae60e0b37c1acd2a0b8df1b"
+   }
+  },
+  "t-teletravail-diapo": {
+   "date": "2026-10-31T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6ae60e0c37c1acd2a0b8df47",
+    "6ac8472a6a5c39ccb65aad3d": "6ae60e0c37c1acd2a0b8df7d",
+    "6ac823306a5c39ccb65921b2": "6ae60e0dab019b90870f3c25",
+    "6ac823306a5c39ccb65921b2:story": "6ae60e0dcf3a3112f3ae33dd"
+   }
+  },
+  "anno-it-cours-mdp": {
+   "date": "2026-11-16T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afb699e710e22a9c7bbd15c",
+    "6ac8472a6a5c39ccb65aad3d": "6afb699f9c7c07cbc8501fec",
+    "6ac823306a5c39ccb65921b2": "6afb699fe9e30bcd5a8be88d",
+    "6ac823306a5c39ccb65921b2:story": "6afb69a03e6202be8788fca5"
+   }
+  },
+  "anno-it-cours-mdp-slides": {
+   "date": "2026-11-17T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6afb69a03e6202be8788fce5",
+    "6ac823306a5c39ccb65921b2": "6afb69a13e6202be8788fd22"
+   }
+  },
+  "st-batterie-vide": {
+   "date": "2026-11-17T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afb69a13e6202be8788fd5a",
+    "6ac8472a6a5c39ccb65aad3d": "6afb69a23e6202be8788fd94",
+    "6ac823306a5c39ccb65921b2": "6afb69a33509d4c5b881c492",
+    "6ac823306a5c39ccb65921b2:story": "6afb69a39c7c07cbc85021d6"
+   }
+  },
+  "anno-it-entreprises-slides": {
+   "date": "2026-11-17T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6afb69a43509d4c5b881c507",
+    "6ac823306a5c39ccb65921b2": "6afb69a45c671a37dd5b3225"
+   }
+  },
+  "st-drone-immo": {
+   "date": "2026-11-17T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afb69a53509d4c5b881c57f",
+    "6ac8472a6a5c39ccb65aad3d": "6afb69a5e9e30bcd5a8bea2c",
+    "6ac823306a5c39ccb65921b2": "6afb69a65c671a37dd5b32ba",
+    "6ac823306a5c39ccb65921b2:story": "6afb69a65c671a37dd5b32e3"
+   }
+  },
+  "anno-it-entreprises": {
+   "date": "2026-11-17T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afb69a79c7c07cbc85022de",
+    "6ac8472a6a5c39ccb65aad3d": "6afb69a79c7c07cbc8502320",
+    "6ac823306a5c39ccb65921b2": "6afb69a85c671a37dd5b3373",
+    "6ac823306a5c39ccb65921b2:story": "6afb69a9710e22a9c7bbd494"
+   }
+  },
+  "st-maison-connectee": {
+   "date": "2026-11-17T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afbdaa04b26315855bfd09f",
+    "6ac8472a6a5c39ccb65aad3d": "6afbdaa04b26315855bfd0e6",
+    "6ac823306a5c39ccb65921b2": "6afbdaa14b26315855bfd145",
+    "6ac823306a5c39ccb65921b2:story": "6afbdaa2f83aaca8f3ac75df"
+   }
+  },
+  "st-pc-avion": {
+   "date": "2026-11-17T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afca802f7b04ce25b567c0d",
+    "6ac8472a6a5c39ccb65aad3d": "6afca802f7b04ce25b567c4b",
+    "6ac823306a5c39ccb65921b2": "6afca8039c73f3089bb12839",
+    "6ac823306a5c39ccb65921b2:story": "6afca803f7b04ce25b5681e5"
+   }
+  },
+  "anno-it-informatique": {
+   "date": "2026-11-18T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afca8046128798257e8ffcd",
+    "6ac8472a6a5c39ccb65aad3d": "6afca804dfd7767b00737452",
+    "6ac823306a5c39ccb65921b2": "6afca8053f600a65285b929f",
+    "6ac823306a5c39ccb65921b2:story": "6afca805f7b04ce25b5682bb"
+   }
+  },
+  "st-services-ilotech": {
+   "date": "2026-11-18T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afca8066128798257e9003d",
+    "6ac8472a6a5c39ccb65aad3d": "6afca8076128798257e901fc",
+    "6ac823306a5c39ccb65921b2": "6afca8089c73f3089bb12a8c",
+    "6ac823306a5c39ccb65921b2:story": "6afca808dfd7767b007379a6"
+   }
+  },
+  "anno-it-onduleur": {
+   "date": "2026-11-18T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afca8099c73f3089bb12b05",
+    "6ac8472a6a5c39ccb65aad3d": "6afca8093f600a65285b9426",
+    "6ac823306a5c39ccb65921b2": "6afca80af7b04ce25b56850f",
+    "6ac823306a5c39ccb65921b2:story": "6afca80adfd7767b00737a1c"
+   }
+  },
+  "st-telephone-plein": {
+   "date": "2026-11-18T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afd1f6193fa11d37d044ece",
+    "6ac8472a6a5c39ccb65aad3d": "6afd1f62bb12698d15957af1",
+    "6ac823306a5c39ccb65921b2": "6afd1f62fc933ac285c0453f",
+    "6ac823306a5c39ccb65921b2:story": "6afd1f63aa3b065dd96e5b9c"
+   }
+  },
+  "anno-it-pc-lent": {
+   "date": "2026-11-18T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afd1f63fc933ac285c0456e",
+    "6ac8472a6a5c39ccb65aad3d": "6afd1f64aa3b065dd96e5bd4",
+    "6ac823306a5c39ccb65921b2": "6afd1f64aa3b065dd96e5bfe",
+    "6ac823306a5c39ccb65921b2:story": "6afd1f6439777dd13e128bd7"
+   }
+  },
+  "st-web-ia": {
+   "date": "2026-11-18T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afdf51a886993bf4afbe541",
+    "6ac8472a6a5c39ccb65aad3d": "6afdf51ba2e55b578d3b466e",
+    "6ac823306a5c39ccb65921b2": "6afdf51ca2e55b578d3b46ad",
+    "6ac823306a5c39ccb65921b2:story": "6afdf51c886993bf4afbe5b7"
+   }
+  },
+  "anno-it-sms-colis": {
+   "date": "2026-11-18T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afdf51d058a84d076339a8f",
+    "6ac8472a6a5c39ccb65aad3d": "6afdf51ead38b37352f942e5",
+    "6ac823306a5c39ccb65921b2": "6afdf51e886993bf4afbe5ff",
+    "6ac823306a5c39ccb65921b2:story": "6afdf51f886993bf4afbe62f"
+   }
+  },
+  "anno-it-story-box": {
+   "date": "2026-11-19T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6afdf51f886993bf4afbe69d",
+    "6ac8472a6a5c39ccb65aad3d": "6afdf5209cf472c6917dad7e",
+    "6ac823306a5c39ccb65921b2": "6afdf5209cf472c6917dada7",
+    "6ac823306a5c39ccb65921b2:story": "6afdf521058a84d076339b0d"
+   }
+  },
+  "c5-ia-donnees": {
+   "date": "2026-11-25T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b066aca608549ccf26219bb",
+    "6ac823306a5c39ccb65921b2": "6b066acbb6204bca46c8d738"
+   }
+  },
+  "b-box-coupure-courant": {
+   "date": "2026-11-25T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b066acbb6204bca46c8d762",
+    "6ac8472a6a5c39ccb65aad3d": "6b066acc40e1d58d12fbd6eb",
+    "6ac823306a5c39ccb65921b2": "6b066acc9cddd8483aacf2ad",
+    "6ac823306a5c39ccb65921b2:story": "6b066acdd8874a038cf23b64"
+   }
+  },
+  "c5-passkey": {
+   "date": "2026-11-25T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b066acdd8874a038cf23ba6",
+    "6ac823306a5c39ccb65921b2": "6b066ace22dfb7833a7ee868"
+   }
+  },
+  "d-commerce-panne": {
+   "date": "2026-11-25T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b066ace9cddd8483aacf318",
+    "6ac8472a6a5c39ccb65aad3d": "6b066acf40e1d58d12fbd735",
+    "6ac823306a5c39ccb65921b2": "6b066acf22dfb7833a7ee8bb",
+    "6ac823306a5c39ccb65921b2:story": "6b066ad0b6204bca46c8d7ec"
+   }
+  },
+  "c6-commerce-conges": {
+   "date": "2026-11-26T06:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b076d59a791bea1b2360691",
+    "6ac823306a5c39ccb65921b2": "6b076d5ab96dd8d3516e9f8d"
+   }
+  },
+  "b-box-aeree": {
+   "date": "2026-11-26T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b076d5bd4eda4b659bc5b30",
+    "6ac8472a6a5c39ccb65aad3d": "6b076d5ba791bea1b236071f",
+    "6ac823306a5c39ccb65921b2": "6b076d5db96dd8d3516ea17c",
+    "6ac823306a5c39ccb65921b2:story": "6b076d5dd4eda4b659bc5ef0"
+   }
+  },
+  "c6-tablette-enfant": {
+   "date": "2026-11-26T10:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b076d5fb8e2338b85702f61",
+    "6ac823306a5c39ccb65921b2": "6b076d60b8e2338b85702f8e"
+   }
+  },
+  "d-bilan-fin-annee": {
+   "date": "2026-11-26T12:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b076d619f6dda31cca61913",
+    "6ac8472a6a5c39ccb65aad3d": "6b076d62d4eda4b659bc613e",
+    "6ac823306a5c39ccb65921b2": "6b076d63b96dd8d3516ea424",
+    "6ac823306a5c39ccb65921b2:story": "6b076d649f6dda31cca61b95"
+   }
+  },
+  "c6-telephone-perdu": {
+   "date": "2026-11-26T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b076d65b96dd8d3516ea55a",
+    "6ac823306a5c39ccb65921b2": "6b076d6507071a606737c7b9"
+   }
+  },
+  "k-annonce-absence": {
+   "date": "2026-11-27T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b08e6d107985b96e3071d9e",
+    "6ac8472a6a5c39ccb65aad3d": "6b08e6d28899c4e7790b3f52",
+    "6ac823306a5c39ccb65921b2": "6b08e6d39131f7416c6713f7",
+    "6ac823306a5c39ccb65921b2:story": "6b08e6d47c3f43554e4d1af1"
+   }
+  },
+  "p-console-sapin": {
+   "date": "2026-11-27T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b08e6d5548b6e180d51abbd",
+    "6ac8472a6a5c39ccb65aad3d": "6b08e6d69131f7416c6714b8",
+    "6ac823306a5c39ccb65921b2": "6b08e6d7548b6e180d51ac23"
+   }
+  },
+  "pa-cadeau-telephone-config": {
+   "date": "2026-11-27T19:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b09db6b2ea34800c28b6f30",
+    "6ac8472a6a5c39ccb65aad3d": "6b09db6c585cafb820d6fb05",
+    "6ac823306a5c39ccb65921b2": "6b09db6cc02ca0988aacd4c3",
+    "6ac823306a5c39ccb65921b2:story": "6b09db6db5cd052fe28617dd"
+   }
+  },
+  "d-cameras-conges": {
+   "date": "2026-11-28T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b09db6d277f27038a31f0d1",
+    "6ac8472a6a5c39ccb65aad3d": "6b09db6e2ea34800c28b6fda",
+    "6ac823306a5c39ccb65921b2": "6b09db6ec02ca0988aacdb72"
+   }
+  },
+  "k-faux-avis-passage": {
+   "date": "2026-11-28T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b09db6f277f27038a31f18b",
+    "6ac8472a6a5c39ccb65aad3d": "6b09db702ea34800c28b7093",
+    "6ac823306a5c39ccb65921b2": "6b09db71277f27038a31f20e",
+    "6ac823306a5c39ccb65921b2:story": "6b09db71c02ca0988aacde36"
+   }
+  },
+  "pa-cameras-commerce-panneau": {
+   "date": "2026-11-28T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0afe1487a1e2d7ec76a0ad",
+    "6ac8472a6a5c39ccb65aad3d": "6b0afe154922b25e3fc8e901",
+    "6ac823306a5c39ccb65921b2": "6b0afe164922b25e3fc8e989",
+    "6ac823306a5c39ccb65921b2:story": "6b0afe17b9b186a7f7bb045a"
+   }
+  },
+  "b-fibre-cable-plie": {
+   "date": "2026-11-28T16:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0afe184922b25e3fc8ea72",
+    "6ac8472a6a5c39ccb65aad3d": "6b0afe194922b25e3fc8eac5",
+    "6ac823306a5c39ccb65921b2": "6b0afe1a5b62080e00246446",
+    "6ac823306a5c39ccb65921b2:story": "6b0afe1b4922b25e3fc8ee23"
+   }
+  },
+  "k-faux-concours": {
+   "date": "2026-11-29T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0b5d115d4376bde3e5c88d",
+    "6ac8472a6a5c39ccb65aad3d": "6b0b5d12c2c05b6cf4abbe4e",
+    "6ac823306a5c39ccb65921b2": "6b0b5d135e276ead9fde9b7e",
+    "6ac823306a5c39ccb65921b2:story": "6b0b5d146deb644351e77e4b"
+   }
+  },
+  "p-photos-fetes-plage": {
+   "date": "2026-11-29T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0b5d1564285fb33743b238",
+    "6ac8472a6a5c39ccb65aad3d": "6b0b5d166deb644351e781ca",
+    "6ac823306a5c39ccb65921b2": "6b0b5d175e276ead9fde9db9",
+    "6ac823306a5c39ccb65921b2:story": "6b0b5d181a50ad4050745cb8"
+   }
+  },
+  "pa-double-authentification": {
+   "date": "2026-11-29T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0c407bccd88670280543c0",
+    "6ac8472a6a5c39ccb65aad3d": "6b0c407c29c771e720b21a6d",
+    "6ac823306a5c39ccb65921b2": "6b0c407cfdca5b4894db453a",
+    "6ac823306a5c39ccb65921b2:story": "6b0c407d7409e3e8628894d4"
+   }
+  },
+  "b-mise-a-jour-patience": {
+   "date": "2026-11-30T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0caeb3f3fb6202567596d1",
+    "6ac8472a6a5c39ccb65aad3d": "6b0caeb5f3fb6202567597bd",
+    "6ac823306a5c39ccb65921b2": "6b0caeb7ccd88670283a5a44",
+    "6ac823306a5c39ccb65921b2:story": "6b0caeb83e3c740122f4a03d"
+   }
+  },
+  "d-compte-fuite": {
+   "date": "2026-11-30T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0caebaf3fb620256759c45",
+    "6ac8472a6a5c39ccb65aad3d": "6b0caebb29c771e720e62d69",
+    "6ac823306a5c39ccb65921b2": "6b0caebdf3fb620256759e36",
+    "6ac823306a5c39ccb65921b2:story": "6b0caec43e3c740122f4b413"
+   }
+  },
+  "k-faux-conseiller": {
+   "date": "2026-12-01T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0e076acc1c975dc36a0f93",
+    "6ac8472a6a5c39ccb65aad3d": "6b0e076bd7825bcd3c66715b",
+    "6ac823306a5c39ccb65921b2": "6b0e076bd7825bcd3c667193",
+    "6ac823306a5c39ccb65921b2:story": "6b0e076b56eae3eece4d9dec"
+   }
+  },
+  "pa-imprimante-hors-ligne": {
+   "date": "2026-12-01T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0e076c28d82d57f69d3ef0",
+    "6ac8472a6a5c39ccb65aad3d": "6b0e076c28d82d57f69d3f22",
+    "6ac823306a5c39ccb65921b2": "6b0e076d56eae3eece4d9e47",
+    "6ac823306a5c39ccb65921b2:story": "6b0e076dcc1c975dc36a0ff8"
+   }
+  },
+  "b-telephone-ne-charge-pas": {
+   "date": "2026-12-01T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b0ea9249c19d0c0667da927",
+    "6ac8472a6a5c39ccb65aad3d": "6b0ea925db751e14bf4ffe68",
+    "6ac823306a5c39ccb65921b2": "6b0ea9251aaeadf702c82fcb",
+    "6ac823306a5c39ccb65921b2:story": "6b0ea9261aaeadf702c83005"
+   }
+  }
+ }
+}

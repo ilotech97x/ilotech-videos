@@ -1,0 +1,394 @@
+2026-10-17 21:05:32  Robot installé : la file Buffer est maintenant gérée depuis ce dépôt
+2026-10-18 10:06:03  OK Buffer b-wifi-barres → youtube le 19/10 16:00
+2026-10-18 10:06:04  OK Buffer b-wifi-barres → tiktok le 19/10 16:00
+2026-10-18 10:06:04  OK Buffer b-wifi-barres → instagram le 19/10 16:00
+2026-10-18 10:06:05  OK Buffer i-cyclone-quiz → tiktok le 20/10 06:00
+2026-10-18 10:06:05  OK Buffer i-cyclone-quiz → instagram le 20/10 06:00
+2026-10-18 10:06:05  OK Buffer d-orage-pc → youtube le 20/10 08:00
+2026-10-18 10:06:06  OK Buffer d-orage-pc → tiktok le 20/10 08:00
+2026-10-18 10:06:06  OK Buffer d-orage-pc → instagram le 20/10 08:00
+2026-10-18 20:18:55  OK Buffer k-qr-piege → youtube le 20/10 12:00
+2026-10-18 20:18:55  OK Buffer k-qr-piege → tiktok le 20/10 12:00
+2026-10-18 20:18:56  OK Buffer k-qr-piege → instagram le 20/10 12:00
+2026-10-18 20:18:56  OK Buffer i-pov-onglets → tiktok le 20/10 14:00
+2026-10-18 20:18:56  OK Buffer i-pov-onglets → instagram le 20/10 14:00
+2026-10-18 20:18:57  OK Buffer p-mot-de-passe → youtube le 20/10 16:00
+2026-10-18 20:18:58  OK Buffer p-mot-de-passe → tiktok le 20/10 16:00
+2026-10-18 20:18:58  OK Buffer p-mot-de-passe → instagram le 20/10 16:00
+2026-10-19 13:04:50  OK Buffer c-321-diapo → youtube le 20/10 19:00
+2026-10-19 13:04:51  OK Buffer c-321-diapo → tiktok le 20/10 19:00
+2026-10-19 13:04:51  OK Buffer c-321-diapo → instagram le 20/10 19:00
+2026-10-19 13:04:52  OK Buffer t-association → tiktok le 21/10 06:00
+2026-10-19 13:04:52  OK Buffer t-association → instagram le 21/10 06:00
+2026-10-19 13:04:53  OK Buffer f-commerces → youtube le 21/10 08:00
+2026-10-19 13:04:54  OK Buffer f-commerces → tiktok le 21/10 08:00
+2026-10-19 13:04:54  OK Buffer f-commerces → instagram le 21/10 08:00
+2026-10-19 21:08:15  OK Buffer i-quiz-mdp → tiktok le 21/10 10:00
+2026-10-19 21:08:16  OK Buffer i-quiz-mdp → instagram le 21/10 10:00
+2026-10-19 21:08:16  OK Buffer vu-batterie → youtube le 21/10 12:00
+2026-10-19 21:08:17  OK Buffer vu-batterie → tiktok le 21/10 12:00
+2026-10-19 21:08:17  OK Buffer vu-batterie → instagram le 21/10 12:00
+2026-10-20 11:16:47  OK Buffer t-black-friday → tiktok le 21/10 14:00
+2026-10-20 11:16:47  OK Buffer t-black-friday → instagram le 21/10 14:00
+2026-10-20 11:16:49  OK Buffer x-cable-martinique → youtube le 21/10 16:00
+2026-10-20 11:16:49  OK Buffer x-cable-martinique → tiktok le 21/10 16:00
+2026-10-20 11:16:50  OK Buffer x-cable-martinique → instagram le 21/10 16:00
+2026-10-20 20:42:55  OK Buffer c-arnaque-annonce-diapo → youtube le 21/10 19:00
+2026-10-20 20:42:56  OK Buffer c-arnaque-annonce-diapo → tiktok le 21/10 19:00
+2026-10-20 20:42:56  OK Buffer c-arnaque-annonce-diapo → instagram le 21/10 19:00
+2026-10-20 20:42:57  OK Buffer i-quiz-ram → tiktok le 22/10 06:00
+2026-10-20 20:42:57  OK Buffer i-quiz-ram → instagram le 22/10 06:00
+2026-10-20 20:42:58  OK Buffer f-depannage → youtube le 22/10 08:00
+2026-10-20 20:42:58  OK Buffer f-depannage → tiktok le 22/10 08:00
+2026-10-20 20:42:59  OK Buffer f-depannage → instagram le 22/10 08:00
+2026-10-20 20:42:59  OK Buffer i-services → tiktok le 22/10 10:00
+2026-10-20 20:42:59  OK Buffer i-services → instagram le 22/10 10:00
+2026-10-21 11:29:36  OK Buffer v-vf-wifi → youtube le 22/10 12:00
+2026-10-21 11:29:37  OK Buffer v-vf-wifi → tiktok le 22/10 12:00
+2026-10-21 11:29:37  OK Buffer v-vf-wifi → instagram le 22/10 12:00
+2026-10-21 11:29:38  OK Buffer i-ssd → tiktok le 22/10 14:00
+2026-10-21 11:29:38  OK Buffer i-ssd → instagram le 22/10 14:00
+2026-10-21 11:29:39  OK Buffer vu-cloud → youtube le 22/10 16:00
+2026-10-21 11:29:40  OK Buffer vu-cloud → tiktok le 22/10 16:00
+2026-10-21 11:29:40  OK Buffer vu-cloud → instagram le 22/10 16:00
+2026-10-21 20:46:27  OK Buffer x-pc-lent → youtube le 22/10 19:00
+2026-10-21 20:46:27  OK Buffer x-pc-lent → tiktok le 22/10 19:00
+2026-10-21 20:46:28  OK Buffer x-pc-lent → instagram le 22/10 19:00
+2026-10-21 20:46:29  OK Buffer t-etudiant → tiktok le 23/10 06:00
+2026-10-21 20:46:29  OK Buffer t-etudiant → instagram le 23/10 06:00
+2026-10-21 20:46:30  OK Buffer c-chaleur-diapo → youtube le 23/10 08:00
+2026-10-21 20:46:30  OK Buffer c-chaleur-diapo → tiktok le 23/10 08:00
+2026-10-21 20:46:30  OK Buffer c-chaleur-diapo → instagram le 23/10 08:00
+2026-10-21 20:46:31  OK Buffer i-wifi-astuce → tiktok le 23/10 10:00
+2026-10-21 20:46:31  OK Buffer i-wifi-astuce → instagram le 23/10 10:00
+2026-10-22 11:29:19  OK Buffer f-donnees → youtube le 23/10 12:00
+2026-10-22 11:29:19  OK Buffer f-donnees → tiktok le 23/10 12:00
+2026-10-22 11:29:20  OK Buffer f-donnees → instagram le 23/10 12:00
+2026-10-22 11:29:20  OK Buffer i-wifi-qr → tiktok le 23/10 14:00
+2026-10-22 11:29:20  OK Buffer i-wifi-qr → instagram le 23/10 14:00
+2026-10-22 11:29:21  OK Buffer v4-avis-cable → youtube le 23/10 16:00
+2026-10-22 11:29:22  OK Buffer v4-avis-cable → tiktok le 23/10 16:00
+2026-10-22 11:29:22  OK Buffer v4-avis-cable → instagram le 23/10 16:00
+2026-10-22 20:46:22  OK Buffer vu-mot-de-passe → youtube le 23/10 19:00
+2026-10-22 20:46:23  OK Buffer vu-mot-de-passe → tiktok le 23/10 19:00
+2026-10-22 20:46:24  OK Buffer vu-mot-de-passe → instagram le 23/10 19:00
+2026-10-22 20:46:24  OK Buffer i-win-v → tiktok le 24/10 06:00
+2026-10-22 20:46:24  OK Buffer i-win-v → instagram le 24/10 06:00
+2026-10-22 20:46:25  OK Buffer x-whatsapp-vole → youtube le 24/10 08:00
+2026-10-22 20:46:25  OK Buffer x-whatsapp-vole → tiktok le 24/10 08:00
+2026-10-22 20:46:26  OK Buffer x-whatsapp-vole → instagram le 24/10 08:00
+2026-10-22 20:46:26  OK Buffer i4-voiture-soleil → tiktok le 24/10 10:00
+2026-10-22 20:46:26  OK Buffer i4-voiture-soleil → instagram le 24/10 10:00
+2026-10-23 11:22:11  OK Buffer c-commerce-diapo → youtube le 24/10 12:00
+2026-10-23 11:22:11  OK Buffer c-commerce-diapo → tiktok le 24/10 12:00
+2026-10-23 11:22:12  OK Buffer c-commerce-diapo → instagram le 24/10 12:00
+2026-10-23 11:22:12  OK Buffer i4-win-point → tiktok le 24/10 14:00
+2026-10-23 11:22:13  OK Buffer i4-win-point → instagram le 24/10 14:00
+2026-10-23 11:22:13  OK Buffer f-pc-gamer → youtube le 24/10 16:00
+2026-10-23 11:22:14  OK Buffer f-pc-gamer → tiktok le 24/10 16:00
+2026-10-23 11:22:14  OK Buffer f-pc-gamer → instagram le 24/10 16:00
+2026-10-23 20:52:49  OK Buffer v4-clients-croient → youtube le 24/10 19:00
+2026-10-23 20:52:49  OK Buffer v4-clients-croient → tiktok le 24/10 19:00
+2026-10-23 20:52:50  OK Buffer v4-clients-croient → instagram le 24/10 19:00
+2026-10-23 20:52:50  OK Buffer t-teletravail → tiktok le 25/10 06:00
+2026-10-23 20:52:50  OK Buffer t-teletravail → instagram le 25/10 06:00
+2026-10-23 20:52:51  OK Buffer vu-pc-chauffe → youtube le 25/10 08:00
+2026-10-23 20:52:51  OK Buffer vu-pc-chauffe → tiktok le 25/10 08:00
+2026-10-23 20:52:52  OK Buffer vu-pc-chauffe → instagram le 25/10 08:00
+2026-10-23 20:52:52  OK Buffer c-imprimante-diapo → youtube le 25/10 10:00
+2026-10-23 20:52:52  OK Buffer c-imprimante-diapo → tiktok le 25/10 10:00
+2026-10-23 20:52:53  OK Buffer c-imprimante-diapo → instagram le 25/10 10:00
+2026-10-24 10:05:06  OK Buffer f-securite → youtube le 25/10 12:00
+2026-10-24 10:05:07  OK Buffer f-securite → tiktok le 25/10 12:00
+2026-10-24 10:05:08  OK Buffer f-securite → instagram le 25/10 12:00
+2026-10-24 10:05:08  OK Buffer v4-controle-parental → youtube le 25/10 14:00
+2026-10-24 10:05:09  OK Buffer v4-controle-parental → tiktok le 25/10 14:00
+2026-10-24 10:05:10  OK Buffer v4-controle-parental → instagram le 25/10 14:00
+2026-10-24 10:05:10  OK Buffer vu-photo-binaire → youtube le 25/10 16:00
+2026-10-24 10:05:11  OK Buffer vu-photo-binaire → tiktok le 25/10 16:00
+2026-10-24 10:05:11  OK Buffer vu-photo-binaire → instagram le 25/10 16:00
+2026-10-24 20:25:03  OK Buffer c-mdp-diapo → youtube le 25/10 19:00
+2026-10-24 20:25:03  OK Buffer c-mdp-diapo → tiktok le 25/10 19:00
+2026-10-24 20:25:03  OK Buffer c-mdp-diapo → instagram le 25/10 19:00
+2026-10-24 20:25:04  OK Buffer f-wifi → youtube le 26/10 06:00
+2026-10-24 20:25:05  OK Buffer f-wifi → tiktok le 26/10 06:00
+2026-10-24 20:25:05  OK Buffer f-wifi → instagram le 26/10 06:00
+2026-10-24 20:25:06  OK Buffer v4-gens-qui → youtube le 26/10 08:00
+2026-10-24 20:25:06  OK Buffer v4-gens-qui → tiktok le 26/10 08:00
+2026-10-24 20:25:07  OK Buffer v4-gens-qui → instagram le 26/10 08:00
+2026-10-24 20:25:08  OK Buffer vu-wifi → youtube le 26/10 10:00
+2026-10-24 20:25:09  OK Buffer vu-wifi → tiktok le 26/10 10:00
+2026-10-24 20:25:09  OK Buffer vu-wifi → instagram le 26/10 10:00
+2026-10-25 10:29:00  OK Buffer c-mises-a-jour-diapo → youtube le 26/10 12:00
+2026-10-25 10:29:01  OK Buffer c-mises-a-jour-diapo → tiktok le 26/10 12:00
+2026-10-25 10:29:01  OK Buffer c-mises-a-jour-diapo → instagram le 26/10 12:00
+2026-10-25 10:29:01  ERREUR Buffer c-mises-a-jour-diapo : [{"message": "Variable \"$input\" got invalid value { type: \"story\" } at \"input.metadata.instagram\"; Expected value of type \"InstagramPostMetadataInput\" to include required field \"shouldShareToFeed\", found: { type: \"story\" }.", "locations": [{"line": 1, "column": 10}], "extensions": {"code": "INTERNAL_SERVER_ERROR"}}]
+2026-10-25 20:30:43  OK Buffer c-mises-a-jour-diapo → youtube le 26/10 12:00
+2026-10-25 20:30:44  OK Buffer c-mises-a-jour-diapo → tiktok le 26/10 12:00
+2026-10-25 20:30:45  OK Buffer c-mises-a-jour-diapo → instagram le 26/10 12:00
+2026-10-25 20:30:45  ERREUR Buffer c-mises-a-jour-diapo : [{"message": "Variable \"$input\" got invalid value { type: \"story\" } at \"input.metadata.instagram\"; Expected value of type \"InstagramPostMetadataInput\" to include required field \"shouldShareToFeed\", found: { type: \"story\" }.", "locations": [{"line": 1, "column": 10}], "extensions": {"code": "INTERNAL_SERVER_ERROR"}}]
+2026-10-26 12:52:27  OK Buffer c-mises-a-jour-diapo → youtube le 26/10 14:00
+2026-10-26 12:52:27  OK Buffer c-mises-a-jour-diapo → tiktok le 26/10 14:00
+2026-10-26 12:52:28  OK Buffer c-mises-a-jour-diapo → instagram le 26/10 14:00
+2026-10-26 12:52:28  ERREUR Buffer c-mises-a-jour-diapo : [{"message": "Variable \"$input\" got invalid value { type: \"story\" } at \"input.metadata.instagram\"; Expected value of type \"InstagramPostMetadataInput\" to include required field \"shouldShareToFeed\", found: { type: \"story\" }.", "locations": [{"line": 1, "column": 10}], "extensions": {"code": "INTERNAL_SERVER_ERROR"}}]
+2026-10-26 21:33:39  OK Buffer c-mises-a-jour-diapo → youtube le 27/10 06:00
+2026-10-26 21:33:40  OK Buffer c-mises-a-jour-diapo → tiktok le 27/10 06:00
+2026-10-26 21:33:40  OK Buffer c-mises-a-jour-diapo → instagram le 27/10 06:00
+2026-10-26 21:33:40  ERREUR Buffer c-mises-a-jour-diapo : [{"message": "Variable \"$input\" got invalid value { type: \"story\" } at \"input.metadata.instagram\"; Expected value of type \"InstagramPostMetadataInput\" to include required field \"shouldShareToFeed\", found: { type: \"story\" }.", "locations": [{"line": 1, "column": 10}], "extensions": {"code": "INTERNAL_SERVER_ERROR"}}]
+2026-10-27 11:57:34  OK Buffer c-mises-a-jour-diapo → youtube le 27/10 14:00
+2026-10-27 11:57:35  OK Buffer c-mises-a-jour-diapo → tiktok le 27/10 14:00
+2026-10-27 11:57:35  OK Buffer c-mises-a-jour-diapo → instagram le 27/10 14:00
+2026-10-27 11:57:36  ERREUR Buffer c-mises-a-jour-diapo : [{"message": "Variable \"$input\" got invalid value { type: \"story\" } at \"input.metadata.instagram\"; Expected value of type \"InstagramPostMetadataInput\" to include required field \"shouldShareToFeed\", found: { type: \"story\" }.", "locations": [{"line": 1, "column": 10}], "extensions": {"code": "INTERNAL_SERVER_ERROR"}}]
+2026-10-27 21:30:19  OK Buffer c-mises-a-jour-diapo → youtube le 28/10 06:00
+2026-10-27 21:30:20  OK Buffer c-mises-a-jour-diapo → tiktok le 28/10 06:00
+2026-10-27 21:30:20  OK Buffer c-mises-a-jour-diapo → instagram le 28/10 06:00
+2026-10-27 21:30:20  ERREUR Buffer c-mises-a-jour-diapo : [{"message": "Variable \"$input\" got invalid value { type: \"story\" } at \"input.metadata.instagram\"; Expected value of type \"InstagramPostMetadataInput\" to include required field \"shouldShareToFeed\", found: { type: \"story\" }.", "locations": [{"line": 1, "column": 10}], "extensions": {"code": "INTERNAL_SERVER_ERROR"}}]
+2026-10-28 12:45:31  OK Buffer t-maman-numero → youtube le 28/10 16:00
+2026-10-28 12:45:32  OK Buffer t-maman-numero → tiktok le 28/10 16:00
+2026-10-28 12:45:33  OK Buffer t-maman-numero → instagram le 28/10 16:00
+2026-10-28 12:45:33  OK Buffer t-maman-numero → instagram story le 28/10 16:05
+2026-10-28 12:45:34  OK Buffer v4-sauvegarde-tel → youtube le 28/10 19:00
+2026-10-28 12:45:35  OK Buffer v4-sauvegarde-tel → tiktok le 28/10 19:00
+2026-10-28 12:45:35  OK Buffer v4-sauvegarde-tel → instagram le 28/10 19:00
+2026-10-28 12:45:36  OK Buffer v4-sauvegarde-tel → instagram story le 28/10 19:05
+2026-10-28 12:45:37  OK Buffer c-orages-diapo → youtube le 29/10 06:00
+2026-10-28 12:45:38  OK Buffer c-orages-diapo → tiktok le 29/10 06:00
+2026-10-28 12:45:38  OK Buffer c-orages-diapo → instagram le 29/10 06:00
+2026-10-28 12:45:39  OK Buffer c-orages-diapo → instagram story le 29/10 06:05
+2026-10-28 12:45:40  OK Buffer t-on-m-appelle → youtube le 29/10 08:00
+2026-10-28 12:45:40  OK Buffer t-on-m-appelle → tiktok le 29/10 08:00
+2026-10-28 12:45:41  OK Buffer t-on-m-appelle → instagram le 29/10 08:00
+2026-10-28 12:45:41  OK Buffer t-on-m-appelle → instagram story le 29/10 08:05
+2026-10-28 21:53:25  OK Buffer v4-vf-cyber → youtube le 29/10 10:00
+2026-10-28 21:53:25  OK Buffer v4-vf-cyber → tiktok le 29/10 10:00
+2026-10-28 21:53:26  OK Buffer v4-vf-cyber → instagram le 29/10 10:00
+2026-10-28 21:53:27  OK Buffer v4-vf-cyber → instagram story le 29/10 10:05
+2026-10-28 21:53:27  OK Buffer c-pc-lent-diapo → youtube le 29/10 12:00
+2026-10-28 21:53:28  OK Buffer c-pc-lent-diapo → tiktok le 29/10 12:00
+2026-10-28 21:53:28  OK Buffer c-pc-lent-diapo → instagram le 29/10 12:00
+2026-10-28 21:53:29  OK Buffer c-pc-lent-diapo → instagram story le 29/10 12:05
+2026-10-28 21:53:29  OK Buffer t-parents → youtube le 29/10 14:00
+2026-10-28 21:53:30  OK Buffer t-parents → tiktok le 29/10 14:00
+2026-10-28 21:53:30  OK Buffer t-parents → instagram le 29/10 14:00
+2026-10-28 21:53:31  OK Buffer t-parents → instagram story le 29/10 14:05
+2026-10-29 13:01:48  OK Buffer v4-vf-donnees → youtube le 29/10 16:00
+2026-10-29 13:01:49  OK Buffer v4-vf-donnees → tiktok le 29/10 16:00
+2026-10-29 13:01:49  OK Buffer v4-vf-donnees → instagram le 29/10 16:00
+2026-10-29 13:01:50  OK Buffer v4-vf-donnees → instagram story le 29/10 16:05
+2026-10-29 13:01:51  OK Buffer c-wifi-box-diapo → youtube le 29/10 19:00
+2026-10-29 13:01:52  OK Buffer c-wifi-box-diapo → tiktok le 29/10 19:00
+2026-10-29 13:01:52  OK Buffer c-wifi-box-diapo → instagram le 29/10 19:00
+2026-10-29 13:01:53  OK Buffer c-wifi-box-diapo → instagram story le 29/10 19:05
+2026-10-29 13:01:54  OK Buffer t-pc-gamer → youtube le 30/10 06:00
+2026-10-29 13:01:54  OK Buffer t-pc-gamer → tiktok le 30/10 06:00
+2026-10-29 13:01:55  OK Buffer t-pc-gamer → instagram le 30/10 06:00
+2026-10-29 13:01:55  OK Buffer t-pc-gamer → instagram story le 30/10 06:05
+2026-10-29 13:01:56  OK Buffer v4-vf-tv-console → youtube le 30/10 08:00
+2026-10-29 13:01:57  OK Buffer v4-vf-tv-console → tiktok le 30/10 08:00
+2026-10-29 13:01:58  OK Buffer v4-vf-tv-console → instagram le 30/10 08:00
+2026-10-29 13:01:58  OK Buffer v4-vf-tv-console → instagram story le 30/10 08:05
+2026-10-29 22:03:26  OK Buffer c4-cyber-tpe-diapo → youtube le 30/10 10:00
+2026-10-29 22:03:26  OK Buffer c4-cyber-tpe-diapo → tiktok le 30/10 10:00
+2026-10-29 22:03:27  OK Buffer c4-cyber-tpe-diapo → instagram le 30/10 10:00
+2026-10-29 22:03:27  OK Buffer c4-cyber-tpe-diapo → instagram story le 30/10 10:05
+2026-10-29 22:03:28  OK Buffer v4-wifi-terrasse → youtube le 30/10 12:00
+2026-10-29 22:03:29  OK Buffer v4-wifi-terrasse → tiktok le 30/10 12:00
+2026-10-29 22:03:29  OK Buffer v4-wifi-terrasse → instagram le 30/10 12:00
+2026-10-29 22:03:30  OK Buffer v4-wifi-terrasse → instagram story le 30/10 12:05
+2026-10-29 22:03:30  OK Buffer c4-reseau-pro-diapo → youtube le 30/10 14:00
+2026-10-29 22:03:31  OK Buffer c4-reseau-pro-diapo → tiktok le 30/10 14:00
+2026-10-29 22:03:31  OK Buffer c4-reseau-pro-diapo → instagram le 30/10 14:00
+2026-10-29 22:03:32  OK Buffer c4-reseau-pro-diapo → instagram story le 30/10 14:05
+2026-10-30 12:46:21  OK Buffer t-sans-me-dire → youtube le 30/10 16:00
+2026-10-30 12:46:22  OK Buffer t-sans-me-dire → tiktok le 30/10 16:00
+2026-10-30 12:46:22  OK Buffer t-sans-me-dire → instagram le 30/10 16:00
+2026-10-30 12:46:23  OK Buffer t-sans-me-dire → instagram story le 30/10 16:05
+2026-10-30 12:46:23  OK Buffer c4-revendre-diapo → youtube le 30/10 19:00
+2026-10-30 12:46:24  OK Buffer c4-revendre-diapo → tiktok le 30/10 19:00
+2026-10-30 12:46:24  OK Buffer c4-revendre-diapo → instagram le 30/10 19:00
+2026-10-30 12:46:25  OK Buffer c4-revendre-diapo → instagram story le 30/10 19:05
+2026-10-30 12:46:25  OK Buffer t-telephone-plein → youtube le 31/10 06:00
+2026-10-30 12:46:26  OK Buffer t-telephone-plein → tiktok le 31/10 06:00
+2026-10-30 12:46:26  OK Buffer t-telephone-plein → instagram le 31/10 06:00
+2026-10-30 12:46:26  OK Buffer t-telephone-plein → instagram story le 31/10 06:05
+2026-10-30 12:46:27  OK Buffer c4-smart-tv-diapo → youtube le 31/10 08:00
+2026-10-30 12:46:27  OK Buffer c4-smart-tv-diapo → tiktok le 31/10 08:00
+2026-10-30 12:46:28  OK Buffer c4-smart-tv-diapo → instagram le 31/10 08:00
+2026-10-30 12:46:28  OK Buffer c4-smart-tv-diapo → instagram story le 31/10 08:05
+2026-10-30 21:43:22  ATTENTION : plus que 5 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-10-30 21:43:23  OK Buffer t-association-diapo → youtube le 31/10 10:00
+2026-10-30 21:43:23  OK Buffer t-association-diapo → tiktok le 31/10 10:00
+2026-10-30 21:43:24  OK Buffer t-association-diapo → instagram le 31/10 10:00
+2026-10-30 21:43:24  OK Buffer t-association-diapo → instagram story le 31/10 10:05
+2026-10-30 21:43:25  OK Buffer t-wifi-invites → youtube le 31/10 12:00
+2026-10-30 21:43:25  OK Buffer t-wifi-invites → tiktok le 31/10 12:00
+2026-10-30 21:43:26  OK Buffer t-wifi-invites → instagram le 31/10 12:00
+2026-10-30 21:43:26  OK Buffer t-wifi-invites → instagram story le 31/10 12:05
+2026-10-30 21:43:27  OK Buffer t-black-friday-diapo → youtube le 31/10 14:00
+2026-10-30 21:43:28  OK Buffer t-black-friday-diapo → tiktok le 31/10 14:00
+2026-10-30 21:43:28  OK Buffer t-black-friday-diapo → instagram le 31/10 14:00
+2026-10-30 21:43:28  OK Buffer t-black-friday-diapo → instagram story le 31/10 14:05
+2026-10-31 11:49:27  ATTENTION : plus que 2 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-10-31 11:49:31  OK Buffer t-etudiant-diapo → youtube le 31/10 16:00
+2026-10-31 11:49:31  OK Buffer t-etudiant-diapo → tiktok le 31/10 16:00
+2026-10-31 11:49:31  OK Buffer t-etudiant-diapo → instagram le 31/10 16:00
+2026-10-31 11:49:32  OK Buffer t-etudiant-diapo → instagram story le 31/10 16:05
+2026-10-31 11:49:32  OK Buffer t-teletravail-diapo → youtube le 31/10 19:00
+2026-10-31 11:49:32  OK Buffer t-teletravail-diapo → tiktok le 31/10 19:00
+2026-10-31 11:49:33  OK Buffer t-teletravail-diapo → instagram le 31/10 19:00
+2026-10-31 11:49:33  OK Buffer t-teletravail-diapo → instagram story le 31/10 19:05
+2026-10-31 21:19:19  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-01 12:53:01  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-01 21:40:10  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-02 16:28:08  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-02 23:32:50  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-03 13:58:33  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-03 22:30:19  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-04 14:09:57  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-04 22:38:39  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-05 14:11:22  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-05 22:38:59  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-06 13:37:59  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-06 22:06:45  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-07 12:34:55  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-07 21:38:42  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-08 12:45:42  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-08 21:47:58  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-09 16:57:00  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-10 00:14:02  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-10 14:04:22  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-10 22:01:47  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-11 13:59:17  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-11 23:11:02  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-12 14:29:50  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-12 22:44:28  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-13 13:57:34  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-13 22:33:18  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-14 12:40:29  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-14 22:00:31  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-15 13:20:29  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-15 22:17:08  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-16 16:37:50  OK Buffer anno-it-cours-mdp → youtube le 16/11 19:00
+2026-11-16 16:37:51  OK Buffer anno-it-cours-mdp → tiktok le 16/11 19:00
+2026-11-16 16:37:51  OK Buffer anno-it-cours-mdp → instagram le 16/11 19:00
+2026-11-16 16:37:52  OK Buffer anno-it-cours-mdp → instagram story le 16/11 19:05
+2026-11-16 16:37:52  OK Buffer anno-it-cours-mdp-slides → tiktok le 17/11 06:00
+2026-11-16 16:37:53  OK Buffer anno-it-cours-mdp-slides → instagram le 17/11 06:00
+2026-11-16 16:37:54  OK Buffer st-batterie-vide → youtube le 17/11 08:00
+2026-11-16 16:37:54  OK Buffer st-batterie-vide → tiktok le 17/11 08:00
+2026-11-16 16:37:55  OK Buffer st-batterie-vide → instagram le 17/11 08:00
+2026-11-16 16:37:55  OK Buffer st-batterie-vide → instagram story le 17/11 08:05
+2026-11-16 16:37:56  OK Buffer anno-it-entreprises-slides → tiktok le 17/11 10:00
+2026-11-16 16:37:56  OK Buffer anno-it-entreprises-slides → instagram le 17/11 10:00
+2026-11-16 16:37:57  OK Buffer st-drone-immo → youtube le 17/11 12:00
+2026-11-16 16:37:57  OK Buffer st-drone-immo → tiktok le 17/11 12:00
+2026-11-16 16:37:58  OK Buffer st-drone-immo → instagram le 17/11 12:00
+2026-11-16 16:37:58  OK Buffer st-drone-immo → instagram story le 17/11 12:05
+2026-11-16 16:37:59  OK Buffer anno-it-entreprises → youtube le 17/11 14:00
+2026-11-16 16:38:00  OK Buffer anno-it-entreprises → tiktok le 17/11 14:00
+2026-11-16 16:38:00  OK Buffer anno-it-entreprises → instagram le 17/11 14:00
+2026-11-16 16:38:01  OK Buffer anno-it-entreprises → instagram story le 17/11 14:05
+2026-11-17 00:40:00  OK Buffer st-maison-connectee → youtube le 17/11 16:00
+2026-11-17 00:40:00  OK Buffer st-maison-connectee → tiktok le 17/11 16:00
+2026-11-17 00:40:01  OK Buffer st-maison-connectee → instagram le 17/11 16:00
+2026-11-17 00:40:02  OK Buffer st-maison-connectee → instagram story le 17/11 16:05
+2026-11-17 15:16:18  OK Buffer st-pc-avion → youtube le 17/11 19:00
+2026-11-17 15:16:18  OK Buffer st-pc-avion → tiktok le 17/11 19:00
+2026-11-17 15:16:19  OK Buffer st-pc-avion → instagram le 17/11 19:00
+2026-11-17 15:16:19  OK Buffer st-pc-avion → instagram story le 17/11 19:05
+2026-11-17 15:16:20  OK Buffer anno-it-informatique → youtube le 18/11 06:00
+2026-11-17 15:16:20  OK Buffer anno-it-informatique → tiktok le 18/11 06:00
+2026-11-17 15:16:21  OK Buffer anno-it-informatique → instagram le 18/11 06:00
+2026-11-17 15:16:21  OK Buffer anno-it-informatique → instagram story le 18/11 06:05
+2026-11-17 15:16:22  OK Buffer st-services-ilotech → youtube le 18/11 08:00
+2026-11-17 15:16:23  OK Buffer st-services-ilotech → tiktok le 18/11 08:00
+2026-11-17 15:16:24  OK Buffer st-services-ilotech → instagram le 18/11 08:00
+2026-11-17 15:16:24  OK Buffer st-services-ilotech → instagram story le 18/11 08:05
+2026-11-17 15:16:25  OK Buffer anno-it-onduleur → youtube le 18/11 10:00
+2026-11-17 15:16:25  OK Buffer anno-it-onduleur → tiktok le 18/11 10:00
+2026-11-17 15:16:26  OK Buffer anno-it-onduleur → instagram le 18/11 10:00
+2026-11-17 15:16:26  OK Buffer anno-it-onduleur → instagram story le 18/11 10:05
+2026-11-17 23:45:37  ATTENTION : plus que 5 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-11-17 23:45:38  OK Buffer st-telephone-plein → youtube le 18/11 12:00
+2026-11-17 23:45:38  OK Buffer st-telephone-plein → tiktok le 18/11 12:00
+2026-11-17 23:45:38  OK Buffer st-telephone-plein → instagram le 18/11 12:00
+2026-11-17 23:45:39  OK Buffer st-telephone-plein → instagram story le 18/11 12:05
+2026-11-17 23:45:39  OK Buffer anno-it-pc-lent → youtube le 18/11 14:00
+2026-11-17 23:45:40  OK Buffer anno-it-pc-lent → tiktok le 18/11 14:00
+2026-11-17 23:45:40  OK Buffer anno-it-pc-lent → instagram le 18/11 14:00
+2026-11-17 23:45:40  OK Buffer anno-it-pc-lent → instagram story le 18/11 14:05
+2026-11-18 14:57:30  ATTENTION : plus que 3 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-11-18 14:57:31  OK Buffer st-web-ia → youtube le 18/11 16:00
+2026-11-18 14:57:31  OK Buffer st-web-ia → tiktok le 18/11 16:00
+2026-11-18 14:57:32  OK Buffer st-web-ia → instagram le 18/11 16:00
+2026-11-18 14:57:32  OK Buffer st-web-ia → instagram story le 18/11 16:05
+2026-11-18 14:57:33  OK Buffer anno-it-sms-colis → youtube le 18/11 19:00
+2026-11-18 14:57:34  OK Buffer anno-it-sms-colis → tiktok le 18/11 19:00
+2026-11-18 14:57:34  OK Buffer anno-it-sms-colis → instagram le 18/11 19:00
+2026-11-18 14:57:35  OK Buffer anno-it-sms-colis → instagram story le 18/11 19:05
+2026-11-18 14:57:35  OK Buffer anno-it-story-box → youtube le 19/11 06:00
+2026-11-18 14:57:36  OK Buffer anno-it-story-box → tiktok le 19/11 06:00
+2026-11-18 14:57:36  OK Buffer anno-it-story-box → instagram le 19/11 06:00
+2026-11-18 14:57:37  OK Buffer anno-it-story-box → instagram story le 19/11 06:05
+2026-11-18 23:43:10  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-19 15:05:51  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-19 23:36:52  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-20 14:43:05  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-20 23:19:17  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-21 13:43:27  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-21 22:26:15  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-22 13:58:34  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-22 22:55:58  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-23 18:10:16  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-24 02:12:44  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-24 16:45:08  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-11-25 00:57:47  OK Buffer c5-ia-donnees → tiktok le 25/11 06:00
+2026-11-25 00:57:47  OK Buffer c5-ia-donnees → instagram le 25/11 06:00
+2026-11-25 00:57:48  OK Buffer b-box-coupure-courant → youtube le 25/11 08:00
+2026-11-25 00:57:48  OK Buffer b-box-coupure-courant → tiktok le 25/11 08:00
+2026-11-25 00:57:48  OK Buffer b-box-coupure-courant → instagram le 25/11 08:00
+2026-11-25 00:57:49  OK Buffer b-box-coupure-courant → instagram story le 25/11 08:05
+2026-11-25 00:57:50  OK Buffer c5-passkey → tiktok le 25/11 10:00
+2026-11-25 00:57:50  OK Buffer c5-passkey → instagram le 25/11 10:00
+2026-11-25 00:57:51  OK Buffer d-commerce-panne → youtube le 25/11 12:00
+2026-11-25 00:57:51  OK Buffer d-commerce-panne → tiktok le 25/11 12:00
+2026-11-25 00:57:52  OK Buffer d-commerce-panne → instagram le 25/11 12:00
+2026-11-25 00:57:52  OK Buffer d-commerce-panne → instagram story le 25/11 12:05
+2026-11-25 00:57:53  ERREUR Buffer k-faux-conseiller : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-25 16:02:13  ERREUR Buffer b-box-aeree : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-26 00:14:17  ERREUR Buffer k-annonce-absence : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-26 15:44:43  ERREUR Buffer k-annonce-absence : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-27 00:22:35  ERREUR Buffer pa-cadeau-telephone-config : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-27 15:35:07  OK Buffer pa-cadeau-telephone-config → youtube le 27/11 19:00
+2026-11-27 15:35:08  OK Buffer pa-cadeau-telephone-config → tiktok le 27/11 19:00
+2026-11-27 15:35:08  OK Buffer pa-cadeau-telephone-config → instagram le 27/11 19:00
+2026-11-27 15:35:09  OK Buffer pa-cadeau-telephone-config → instagram story le 27/11 19:05
+2026-11-27 15:35:09  OK Buffer d-cameras-conges → youtube le 28/11 06:00
+2026-11-27 15:35:10  OK Buffer d-cameras-conges → tiktok le 28/11 06:00
+2026-11-27 15:35:11  OK Buffer d-cameras-conges → instagram le 28/11 06:00
+2026-11-27 15:35:11  STORY IGNORÉE d-cameras-conges → instagram : instagram story : Invalid post: Video must be no longer than 1m 1s for Instagram Stories.
+2026-11-27 15:35:12  OK Buffer k-faux-avis-passage → youtube le 28/11 08:00
+2026-11-27 15:35:12  OK Buffer k-faux-avis-passage → tiktok le 28/11 08:00
+2026-11-27 15:35:13  OK Buffer k-faux-avis-passage → instagram le 28/11 08:00
+2026-11-27 15:35:14  OK Buffer k-faux-avis-passage → instagram story le 28/11 08:05
+2026-11-27 15:35:14  ERREUR Buffer pa-cameras-commerce-panneau : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-28 00:02:52  ERREUR Buffer pa-cameras-commerce-panneau : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-28 14:21:15  ERREUR Buffer k-faux-concours : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-28 23:07:51  ERREUR Buffer pa-double-authentification : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-29 14:49:03  ERREUR Buffer b-mise-a-jour-patience : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-29 23:36:43  ERREUR Buffer k-faux-conseiller : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-30 19:31:54  OK Buffer k-faux-conseiller → youtube le 01/12 06:00
+2026-11-30 19:31:55  OK Buffer k-faux-conseiller → tiktok le 01/12 06:00
+2026-11-30 19:31:55  OK Buffer k-faux-conseiller → instagram le 01/12 06:00
+2026-11-30 19:31:55  OK Buffer k-faux-conseiller → instagram story le 01/12 06:05
+2026-11-30 19:31:56  OK Buffer pa-imprimante-hors-ligne → youtube le 01/12 08:00
+2026-11-30 19:31:56  OK Buffer pa-imprimante-hors-ligne → tiktok le 01/12 08:00
+2026-11-30 19:31:57  OK Buffer pa-imprimante-hors-ligne → instagram le 01/12 08:00
+2026-11-30 19:31:57  OK Buffer pa-imprimante-hors-ligne → instagram story le 01/12 08:05
+2026-11-30 19:31:58  ERREUR Buffer b-telephone-ne-charge-pas : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-12-01 07:01:56  OK Buffer b-telephone-ne-charge-pas → youtube le 01/12 10:00
+2026-12-01 07:01:57  OK Buffer b-telephone-ne-charge-pas → tiktok le 01/12 10:00
+2026-12-01 07:01:57  OK Buffer b-telephone-ne-charge-pas → instagram le 01/12 10:00
+2026-12-01 07:01:58  OK Buffer b-telephone-ne-charge-pas → instagram story le 01/12 10:05
+2026-12-01 07:01:58  ERREUR Buffer d-cyclone-materiel : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.
+2026-12-02 01:08:33  Buffer : file pleine ou plus rien à programmer (26 contenus en ligne en réserve)
