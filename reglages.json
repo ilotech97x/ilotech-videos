@@ -20,8 +20,7 @@
   "instagram",
   "facebook"
  ],
- "max_en_attente": 0,
+ "max_en_attente": 10,
  "image_couverture_ms": 1500,
- "url_hebergement": "https://raw.githubusercontent.com/ilotech97x/ilotech-videos/main",
- "pause": "02/12 : pause demandée par Erwan (anciennes vidéos). Remettre max_en_attente à 10 pour relancer."
+ "url_hebergement": "https://raw.githubusercontent.com/ilotech97x/ilotech-videos/main"
 }
