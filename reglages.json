@@ -21,7 +21,6 @@
   "facebook"
  ],
  "max_en_attente": 10,
- "max_par_jour_marque": {"sousou": 1, "woolib": 1, "lakaynou": 1},
  "image_couverture_ms": 1500,
  "url_hebergement": "https://raw.githubusercontent.com/ilotech97x/ilotech-videos/main"
 }
