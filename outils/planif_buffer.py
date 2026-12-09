@@ -12,6 +12,7 @@ partagé avec le PC), cloud.json (dernier passage du robot), journal.txt, reglag
 Clé : variable d'environnement BUFFER_API_KEY (secret du dépôt). Elle n'est jamais écrite dans un fichier.
 """
 import datetime as dt
+import collections
 import json
 import os
 import pathlib
@@ -56,6 +57,8 @@ VAR = "BUFFER_API_KEY"  # compte Buffer IloTech (par défaut)
 # Un compte Buffer gratuit par marque (3 réseaux chacun) : les contenus d'une marque partent sur SES réseaux.
 # Tant que la clé d'une marque manque, ses contenus attendent dans la réserve (jamais publiés chez IloTech).
 COMPTES = {"sousou": "BUFFER_API_KEY_SOUSOU", "woolib": "BUFFER_API_KEY_WOOLIB"}
+# Marques sans compte Buffer à elles : publiées sur les réseaux d'une autre (La Kay Nou = service IloTech, ilo-tech.com/lakaynou/).
+SUR = {"lakaynou": "ilotech"}
 
 
 def lire_cle(nom=VAR):
@@ -77,11 +80,16 @@ def key(nom=VAR):
     return k
 
 
+def propre(it):
+    """Marque d'origine du contenu (avant SUR) : sert au plafond par jour."""
+    return it.get("compte") or marque(it)
+
+
 def marque(it):
     """Marque d'un contenu : champ « compte » (fiche de production), sinon un mot de l'identifiant (aa-sousou-tontine)."""
     c = it.get("compte")
     if c:
-        return c
+        return SUR.get(c, c)
     mots = it["id"].split("-")
     return next((m for m in COMPTES if m in mots), "ilotech")
 
@@ -275,6 +283,18 @@ def remplir(essai=False, limite=None):
         log(f"En attente d'un compte Buffer : {', '.join(sans)} (clé {', '.join(COMPTES.get(m, '?') for m in sans)} absente"
             " ou aucun réseau compatible)")
     rest = [it for it in rest if cibles(comptes, it)]
+    # plafond par jour et par marque (reglages.json « max_par_jour_marque ») : une petite réserve s'étale sur plusieurs jours
+    cap = CONF.get("max_par_jour_marque", {})
+    cat_id = {x["id"]: x for x in cat}
+    par_jour = collections.Counter((propre(cat_id[i]), dt.datetime.fromisoformat(p["date"]).date())
+                                   for i, p in etat["posts"].items() if i in cat_id)
+
+    def libre(x, when):
+        """Sous le plafond du jour ; une marque plafonnée attend le bon type de créneau (vidéo aux heures « vidéo »)."""
+        if propre(x) not in cap:
+            return True
+        video = when.strftime("%H:%M") in CONF["heures_video"]
+        return par_jour[(propre(x), when.date())] < cap[propre(x)] and (x["kind"] == "video") == video
 
     def place(it):
         """Le post et sa story éventuelle tiennent-ils dans la file gratuite (10 par réseau) ?"""
@@ -291,8 +311,11 @@ def remplir(essai=False, limite=None):
     n = 0
     for _ in range(tours):
         when = next(gen)
-        it = pick([x for x in rest if place(x)], when)
+        ok = [x for x in rest if place(x)]
+        it = pick([x for x in ok if libre(x, when)], when)
         if not it:
+            if ok:  # seul le plafond du jour bloque : créneau suivant
+                continue
             break
         targets = cibles(comptes, it)
         besoin = place(it)
@@ -302,6 +325,7 @@ def remplir(essai=False, limite=None):
                   + (f"  + story : {', '.join(st)}" if st else ""))
             for cid, k in besoin.items():
                 pending[cid] += k
+            par_jour[(propre(it), when.date())] += 1
             rest.remove(it)
             continue
         done = {}
@@ -319,6 +343,7 @@ def remplir(essai=False, limite=None):
             for cid, k in besoin.items():
                 pending[cid] += k
             etat["posts"][it["id"]] = {"date": when.isoformat(), "canaux": done}
+            par_jour[(propre(it), when.date())] += 1
             ecrire("etat.json", etat)
             rest.remove(it)
             n += 1
