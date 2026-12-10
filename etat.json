@@ -1365,6 +1365,47 @@
     "6b0faa798541f09ecb16dd0c": "6b109d916842936700aa20fb",
     "6b0faa798541f09ecb16dd0c:story": "6b109d9231d76fbe66a50c88"
    }
+  },
+  "c5-sousou-etapes": {
+   "date": "2026-12-10T06:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b19eec798a36609c6cdaa4f",
+    "6b0faa798541f09ecb16dd0c": "6b19eec8e0c82bff34fcd733"
+   }
+  },
+  "v5-lakaynou-belle-maman": {
+   "date": "2026-12-10T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b19eec9e63d8e6a1bce21c6",
+    "6ac8472a6a5c39ccb65aad3d": "6b19eecbd456f1c6e62e0db7",
+    "6ac823306a5c39ccb65921b2": "6b19eecc98a36609c6cdaa52",
+    "6ac823306a5c39ccb65921b2:story": "6b19eecd98a36609c6cdaa53"
+   }
+  },
+  "v5-lakaynou-jardin": {
+   "date": "2026-12-10T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b19eecfffb6fd582ec65637",
+    "6ac8472a6a5c39ccb65aad3d": "6b19eed0ffb6fd582ec6563b",
+    "6ac823306a5c39ccb65921b2": "6b19eed098a36609c6cdaa57",
+    "6ac823306a5c39ccb65921b2:story": "6b19eed198a36609c6cdaa59"
+   }
+  },
+  "v5-sousou-desaccord": {
+   "date": "2026-12-10T12:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b19eed2e63d8e6a1bce2203",
+    "6b0faa798541f09ecb16dd0c": "6b19eed3d456f1c6e62e172b",
+    "6b0faa798541f09ecb16dd0c:story": "6b19eed4e0c82bff34fcd753"
+   }
+  },
+  "v5-sousou-invitation": {
+   "date": "2026-12-10T14:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b19eed5e0c82bff34fcd755",
+    "6b0faa798541f09ecb16dd0c": "6b19eed6e0c82bff34fcd75d",
+    "6b0faa798541f09ecb16dd0c:story": "6b19eed7d456f1c6e62e173e"
+   }
   }
  }
 }
