@@ -1406,6 +1406,14 @@
     "6b0faa798541f09ecb16dd0c": "6b19eed6e0c82bff34fcd75d",
     "6b0faa798541f09ecb16dd0c:story": "6b19eed7d456f1c6e62e173e"
    }
+  },
+  "v5-sousou-echange": {
+   "date": "2026-12-11T08:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b1b54bba46e408d2096127f",
+    "6b0faa798541f09ecb16dd0c": "6b1b54bc898034b4522b3570",
+    "6b0faa798541f09ecb16dd0c:story": "6b1b54be8c76380bdda302d5"
+   }
   }
  }
 }
