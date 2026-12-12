@@ -450,3 +450,16 @@
 2026-12-11 07:40:55  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
 2026-12-11 23:36:54  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-11 23:36:54  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-12-12 07:55:28  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-12 07:55:29  OK Buffer b-lakaynou-bricolage → youtube le 12/12 10:00
+2026-12-12 07:55:29  OK Buffer b-lakaynou-bricolage → tiktok le 12/12 10:00
+2026-12-12 07:55:30  OK Buffer b-lakaynou-bricolage → instagram le 12/12 10:00
+2026-12-12 07:55:30  OK Buffer b-lakaynou-bricolage → instagram story le 12/12 10:05
+2026-12-12 07:55:31  OK Buffer c5-sousou-etapes-diapo → tiktok le 12/12 12:00
+2026-12-12 07:55:31  OK Buffer c5-sousou-etapes-diapo → instagram le 12/12 12:00
+2026-12-12 07:55:31  OK Buffer c5-sousou-etapes-diapo → instagram story le 12/12 12:05
+2026-12-12 07:55:32  OK Buffer f12-b-ilotech-onduleur → youtube le 12/12 14:00
+2026-12-12 07:55:32  OK Buffer f12-b-ilotech-onduleur → tiktok le 12/12 14:00
+2026-12-12 07:55:33  OK Buffer f12-b-ilotech-onduleur → instagram le 12/12 14:00
+2026-12-12 07:55:33  OK Buffer f12-b-ilotech-onduleur → instagram story le 12/12 14:05
+2026-12-12 07:55:34  ERREUR Buffer k-lakaynou-samedi : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.

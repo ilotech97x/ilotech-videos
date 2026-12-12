@@ -1,6 +1,6 @@
 {
- "dernier_passage": "2026-12-11T23:36:54-04:00",
- "ok": true,
- "programmes": 0,
- "message": "ok"
+ "dernier_passage": "2026-12-12T07:55:34-04:00",
+ "ok": false,
+ "programmes": 3,
+ "message": "youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
 }
