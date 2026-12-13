@@ -1440,6 +1440,24 @@
     "6ac823306a5c39ccb65921b2": "6b1d3634e4127730e15ac543",
     "6ac823306a5c39ccb65921b2:story": "6b1d3635bc9ba00e3262df3e"
    }
+  },
+  "k-lakaynou-samedi": {
+   "date": "2026-12-13T06:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b1de01b4e5641fbcc8e6f56",
+    "6ac8472a6a5c39ccb65aad3d": "6b1de021576400542846f319",
+    "6ac823306a5c39ccb65921b2": "6b1de02a4e5641fbcc8e74dd",
+    "6ac823306a5c39ccb65921b2:story": "6b1de030cc218f1d9773b353"
+   }
+  },
+  "t3-lakaynou-maison": {
+   "date": "2026-12-13T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b1de03a2efac0defce66427",
+    "6ac8472a6a5c39ccb65aad3d": "6b1de041cc218f1d9773befe",
+    "6ac823306a5c39ccb65921b2": "6b1de04674fb1334091f555f",
+    "6ac823306a5c39ccb65921b2:story": "6b1de0484e5641fbcc8e91d4"
+   }
   }
  }
 }
