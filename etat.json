@@ -1458,6 +1458,23 @@
     "6ac823306a5c39ccb65921b2": "6b1de04674fb1334091f555f",
     "6ac823306a5c39ccb65921b2:story": "6b1de0484e5641fbcc8e91d4"
    }
+  },
+  "f12-b-ilotech-wifi-chambre": {
+   "date": "2026-12-13T10:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b1e835174fb1334094b0f27",
+    "6ac8472a6a5c39ccb65aad3d": "6b1e83534e5641fbccbab097",
+    "6ac823306a5c39ccb65921b2": "6b1e83535764005428739fab",
+    "6ac823306a5c39ccb65921b2:story": "6b1e8354bee0e9daaed88f33"
+   }
+  },
+  "k-sousou-cahier": {
+   "date": "2026-12-13T12:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b1e835574fb1334094b0f2f",
+    "6b0faa798541f09ecb16dd0c": "6b1e83564e5641fbccbab09b",
+    "6b0faa798541f09ecb16dd0c:story": "6b1e8357bee0e9daaed88f34"
+   }
   }
  }
 }
