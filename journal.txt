@@ -463,3 +463,5 @@
 2026-12-12 07:55:33  OK Buffer f12-b-ilotech-onduleur → instagram le 12/12 14:00
 2026-12-12 07:55:33  OK Buffer f12-b-ilotech-onduleur → instagram story le 12/12 14:05
 2026-12-12 07:55:34  ERREUR Buffer k-lakaynou-samedi : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-12-12 22:11:12  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-12 22:11:12  ERREUR Buffer f12-b-ilotech-wifi-chambre : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
