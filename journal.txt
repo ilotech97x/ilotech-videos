@@ -472,3 +472,5 @@
 2026-12-14 00:44:14  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-14 00:44:14  ERREUR Buffer f12-b-lakaynou-noel : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
 2026-12-14 00:44:14  ERREUR fiche Google (lecture du compte) : 'latin-1' codec can't encode character '\ufeff' in position 7: ordinal not in range(256)
+2026-12-14 00:45:45  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-14 00:45:45  ERREUR Buffer f12-b-lakaynou-noel : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
