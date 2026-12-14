@@ -1501,6 +1501,46 @@
     "6ac823306a5c39ccb65921b2": "6b1f23b35764005428a69c4b",
     "6ac823306a5c39ccb65921b2:story": "6b1f23b55764005428a69c55"
    }
+  },
+  "f12-ilotech-site-google": {
+   "date": "2026-12-14T12:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b1fbfa7a14bf5a12610fa98",
+    "6ac823306a5c39ccb65921b2": "6b1fbfa782089bb2915a2d82",
+    "6ac823306a5c39ccb65921b2:story": "6b1fbfa83b7c0b07735f86d1"
+   }
+  },
+  "f12-p-ilotech-assistant-ia": {
+   "date": "2026-12-14T14:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b1fbfa846927f24b9497a17",
+    "6ac823306a5c39ccb65921b2": "6b1fbfa982089bb2915a2d86",
+    "6ac823306a5c39ccb65921b2:story": "6b1fbfaaa14bf5a12610fcbb"
+   }
+  },
+  "f12-p-ilotech-plan-cyclone": {
+   "date": "2026-12-14T18:30:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b1fbfaa46927f24b9497a1c",
+    "6ac823306a5c39ccb65921b2": "6b1fbfab7d6611c6f4f9cebb",
+    "6ac823306a5c39ccb65921b2:story": "6b1fbfabb16071c04eaba29e"
+   }
+  },
+  "f12-b-sousou-reglement": {
+   "date": "2026-12-15T08:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b1fbfac82089bb2915a2e9d",
+    "6b0faa798541f09ecb16dd0c": "6b1fbfac7d6611c6f4f9d017",
+    "6b0faa798541f09ecb16dd0c:story": "6b1fbfad3b7c0b07735f87f2"
+   }
+  },
+  "f12-sousou-diaspora": {
+   "date": "2026-12-16T08:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b1fbfada14bf5a12610fe37",
+    "6b0faa798541f09ecb16dd0c": "6b1fbfae3b7c0b07735f87f3",
+    "6b0faa798541f09ecb16dd0c:story": "6b1fbfaeb16071c04eaba32c"
+   }
   }
  },
  "google": {
