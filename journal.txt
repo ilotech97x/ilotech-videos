@@ -469,3 +469,6 @@
 2026-12-13 05:44:43  ERREUR Buffer f12-b-ilotech-wifi-chambre : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
 2026-12-13 22:06:40  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-13 22:06:41  ERREUR Buffer f12-b-lakaynou-noel : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-12-14 00:44:14  En attente d'un compte Buffer : woolib (clé BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-14 00:44:14  ERREUR Buffer f12-b-lakaynou-noel : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-12-14 00:44:14  ERREUR fiche Google (lecture du compte) : 'latin-1' codec can't encode character '\ufeff' in position 7: ordinal not in range(256)
