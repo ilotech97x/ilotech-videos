@@ -484,3 +484,9 @@
 2026-12-14 00:51:48  OK Buffer f12-b-lakaynou-noel → fiche Google le 14/12 12:00
 2026-12-14 00:51:48  OK Buffer f12-ilotech-site-google → fiche Google le 17/12 12:00
 2026-12-14 00:51:48  OK Buffer f12-lakaynou-lavage-auto → fiche Google le 20/12 12:00
+2026-12-14 00:57:33  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-14 00:57:33  ATTENTION : plus que 7 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-14 00:57:34  ERREUR Buffer f12-ilotech-site-google : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-12-14 00:57:35  OK Buffer f12-ilotech-site-google → fiche Google le 14/12 12:00
+2026-12-14 00:57:35  OK Buffer f12-p-ilotech-assistant-ia → fiche Google le 17/12 12:00
+2026-12-14 00:57:36  OK Buffer f12-p-ilotech-plan-cyclone → fiche Google le 20/12 12:00

@@ -1504,6 +1504,19 @@
   }
  },
  "google": {
-  "posts": {}
+  "posts": {
+   "f12-ilotech-site-google": {
+    "date": "2026-12-14T12:00:00-04:00",
+    "post": "6b1f773f4e5641fbcc042ca1"
+   },
+   "f12-p-ilotech-assistant-ia": {
+    "date": "2026-12-17T12:00:00-04:00",
+    "post": "6b1f773fbee0e9daae21b7df"
+   },
+   "f12-p-ilotech-plan-cyclone": {
+    "date": "2026-12-20T12:00:00-04:00",
+    "post": "6b1f77405764005428bd567c"
+   }
+  }
  }
 }
