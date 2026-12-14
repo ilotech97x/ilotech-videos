@@ -1504,6 +1504,19 @@
   }
  },
  "google": {
-  "posts": {}
+  "posts": {
+   "f12-b-lakaynou-noel": {
+    "date": "2026-12-14T12:00:00-04:00",
+    "post": "6b1f75e4409ff95798b059fc"
+   },
+   "f12-ilotech-site-google": {
+    "date": "2026-12-17T12:00:00-04:00",
+    "post": "6b1f75e44e5641fbcc03ef8b"
+   },
+   "f12-lakaynou-lavage-auto": {
+    "date": "2026-12-20T12:00:00-04:00",
+    "post": "6b1f75e45764005428bd1ba3"
+   }
+  }
  }
 }
