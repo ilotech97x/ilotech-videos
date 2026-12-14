@@ -16,6 +16,7 @@ import collections
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 import urllib.error
@@ -356,6 +357,80 @@ def remplir(essai=False, limite=None):
     return n, erreurs
 
 
+# ---------- Fiche Google (Google Business Profile) ----------
+# Compte Buffer à part (compte Google ilotech.contact, gratuit) : clé BUFFER_API_KEY_GOOGLE.
+# Étape séparée : une photo à la fois (couverture de la vidéo ou 1re image du carrousel), rythme lent,
+# seulement les contenus IloTech (La Kay Nou comprise). Une erreur ici n'arrête jamais les autres réseaux.
+CLE_GOOGLE = "BUFFER_API_KEY_GOOGLE"
+LIEN_GOOGLE = {"lakaynou": "https://ilo-tech.com/lakaynou/"}
+
+
+def texte_google(it):
+    """Google refuse les mots-dièse inutiles et les numéros de téléphone : on garde le texte simple (1 500 car. max)."""
+    t = re.sub(r"(?<!\w)#\w+", "", it["facebook"])
+    t = re.sub(r"[ \t]+\n", "\n", t)
+    t = re.sub(r"\n{3,}", "\n\n", t).strip()
+    return t[:1450]
+
+
+def image_google(it):
+    """Chemin (dans le dépôt) de la photo à publier, ou None si le contenu n'en a pas encore."""
+    if it["kind"] == "images":
+        return it["fichiers"][0]
+    return it.get("couverture")
+
+
+def google_business(etat, cat, now, essai=False):
+    """Programme les prochains posts de la fiche Google. Renvoie la liste des erreurs."""
+    if not lire_cle(CLE_GOOGLE):
+        return []
+    g = etat.setdefault("google", {"posts": {}})
+    try:
+        fiches = [c for c in channels(CLE_GOOGLE) if c["service"] == "googlebusiness"]
+    except Exception as e:
+        log(f"ERREUR fiche Google (lecture du compte) : {e}")
+        return [f"google : {e}"]
+    if not fiches:
+        log("Fiche Google : aucun Google Business Profile dans le compte Buffer de la clé BUFFER_API_KEY_GOOGLE")
+        return []
+    ecart = dt.timedelta(days=CONF.get("google_tous_les_jours", 3))
+    heure = CONF.get("google_heure", "12:00")
+    dates = [dt.datetime.fromisoformat(p["date"]) for p in g["posts"].values()]
+    a_venir = sum(d > now for d in dates)
+    prochain = max(dates) + ecart if dates else now + dt.timedelta(hours=2)
+    cand = [it for it in cat if it["id"] not in g["posts"] and marque(it) == "ilotech" and image_google(it)]
+    erreurs = []
+    while a_venir < CONF.get("google_en_attente", 3) and cand:
+        h, m = map(int, heure.split(":"))
+        quand = max(prochain, now + dt.timedelta(hours=2)).replace(hour=h, minute=m, second=0, microsecond=0)
+        if quand < now + dt.timedelta(hours=1):
+            quand += dt.timedelta(days=1)
+        it = cand.pop(0)
+        url = CONF["url_hebergement"].rstrip("/") + "/" + image_google(it)
+        if essai:
+            print(f"[essai] {quand:%a %d/%m %H:%M}  google {it['id']}  ({image_google(it)})")
+        else:
+            inp = {"channelId": fiches[0]["id"], "text": texte_google(it), "schedulingType": "automatic",
+                   "mode": "customScheduled", "dueAt": utc(quand),
+                   "assets": [{"image": {"url": url, "metadata": {"altText": it["titre"]}}}],
+                   "metadata": {"google": {"type": "whats_new", "detailsWhatsNew": {
+                       "button": "learn_more", "link": LIEN_GOOGLE.get(propre(it), "https://ilo-tech.com/")}}}}
+            try:
+                r = gql(MUTATION, {"input": inp}, CLE_GOOGLE)["createPost"]
+                if "message" in r:
+                    raise RuntimeError(r["message"])
+            except Exception as e:
+                log(f"ERREUR fiche Google {it['id']} : {e}")
+                erreurs.append(f"google : {e}")
+                break
+            g["posts"][it["id"]] = {"date": quand.isoformat(), "post": r["post"]["id"]}
+            ecrire("etat.json", etat)
+            log(f"OK Buffer {it['id']} → fiche Google le {quand:%d/%m %H:%M}")
+        a_venir += 1
+        prochain = quand + ecart
+    return erreurs
+
+
 def main():
     """Passage du robot GitHub : programme, puis note l'heure du passage dans cloud.json (le PC la lit)."""
     essai = "--essai" in sys.argv
@@ -371,6 +446,12 @@ def main():
     except Exception as e:
         n, erreurs = 0, [str(e)]
         log(f"ERREUR : {e}")
+    try:  # fiche Google : étape à part, après les autres réseaux
+        erreurs += google_business(lire("etat.json", {"posts": {}}), lire("catalogue.json", {"contenus": []})["contenus"],
+                                   dt.datetime.now(MQ), essai)
+    except Exception as e:
+        erreurs.append(f"google : {e}")
+        log(f"ERREUR fiche Google : {e}")
     if not essai:
         ecrire("cloud.json", {"dernier_passage": dt.datetime.now(MQ).isoformat(timespec="seconds"), "ok": not erreurs,
                               "programmes": n, "message": "; ".join(erreurs)[:500] or "ok"})
