@@ -57,9 +57,10 @@ def log(msg):
 VAR = "BUFFER_API_KEY"  # compte Buffer IloTech (par défaut)
 # Un compte Buffer gratuit par marque (3 réseaux chacun) : les contenus d'une marque partent sur SES réseaux.
 # Tant que la clé d'une marque manque, ses contenus attendent dans la réserve (jamais publiés chez IloTech).
-COMPTES = {"sousou": "BUFFER_API_KEY_SOUSOU", "woolib": "BUFFER_API_KEY_WOOLIB"}
-# Marques sans compte Buffer à elles : publiées sur les réseaux d'une autre (La Kay Nou = service IloTech, ilo-tech.com/lakaynou/).
-SUR = {"lakaynou": "ilotech"}
+# Chaque marque est une entreprise à part (même domaine ilo-tech.com seulement pour économiser) : JAMAIS de contenu
+# d'une marque sur les comptes d'une autre. Une marque sans clé attend dans la réserve.
+COMPTES = {"sousou": "BUFFER_API_KEY_SOUSOU", "woolib": "BUFFER_API_KEY_WOOLIB", "lakaynou": "BUFFER_API_KEY_LAKAYNOU"}
+SUR = {}  # plus aucune marque publiée chez une autre (décision d'Erwan, 14/12/2026)
 
 
 def lire_cle(nom=VAR):
@@ -363,7 +364,7 @@ def remplir(essai=False, limite=None):
 # seulement les contenus IloTech (La Kay Nou comprise). Une erreur ici n'arrête jamais les autres réseaux.
 CLE_GOOGLE = "BUFFER_API_KEY_GOOGLE"
 WHATSAPP = "https://wa.me/qr/5Z76NB6T7IRNA1"
-LIEN_GOOGLE = {"lakaynou": "https://ilo-tech.com/lakaynou/"}
+LIEN_GOOGLE = {}  # fiche Google IloTech : contenus IloTech seulement
 
 
 def texte_google(it):
