@@ -362,12 +362,16 @@ def remplir(essai=False, limite=None):
 # Étape séparée : une photo à la fois (couverture de la vidéo ou 1re image du carrousel), rythme lent,
 # seulement les contenus IloTech (La Kay Nou comprise). Une erreur ici n'arrête jamais les autres réseaux.
 CLE_GOOGLE = "BUFFER_API_KEY_GOOGLE"
+WHATSAPP = "https://wa.me/qr/5Z76NB6T7IRNA1"
 LIEN_GOOGLE = {"lakaynou": "https://ilo-tech.com/lakaynou/"}
 
 
 def texte_google(it):
     """Google refuse les mots-dièse inutiles et les numéros de téléphone : on garde le texte simple (1 500 car. max)."""
-    t = re.sub(r"(?<!\w)#\w+", "", it["facebook"])
+    lignes = [l for l in it["facebook"].splitlines()
+              if not l.strip().startswith("#") and "Voix de synthèse" not in l]  # photo fixe : pas de mention de voix
+    t = re.sub(r",?\s*lien en bio", " : " + WHATSAPP, "\n".join(lignes))  # pas de « bio » sur Google
+    t = re.sub(r"(?<!\w)#\w+", "", t)
     t = re.sub(r"[ \t]+\n", "\n", t)
     t = re.sub(r"\n{3,}", "\n\n", t).strip()
     return t[:1450]
