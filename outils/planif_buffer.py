@@ -75,7 +75,7 @@ def lire_cle(nom=VAR):
 
 
 def key(nom=VAR):
-    k = lire_cle(nom)
+    k = (lire_cle(nom) or "").replace("\ufeff", "").strip()  # PowerShell ajoute parfois un BOM invisible
     if not k:
         raise RuntimeError(f"clé Buffer absente (secret {nom})")
     return k
