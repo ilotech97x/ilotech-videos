@@ -290,6 +290,11 @@ def remplir(essai=False, limite=None):
     cat_id = {x["id"]: x for x in cat}
     par_jour = collections.Counter((propre(cat_id[i]), dt.datetime.fromisoformat(p["date"]).date())
                                    for i, p in etat["posts"].items() if i in cat_id)
+    # YouTube (Buffer) refuse plus de 2 vidéos programmées par jour et par chaîne : au-delà, le contenu part sans YouTube
+    yt_ids = {c["id"] for c in chans if c["service"] == "youtube"}
+    yt_jour = collections.Counter((cid, dt.datetime.fromisoformat(p["date"]).date())
+                                  for p in etat["posts"].values() for cid in p["canaux"] if cid in yt_ids)
+    yt_max = CONF.get("youtube_par_jour", 2)
 
     def libre(x, when):
         """Sous le plafond du jour ; une marque plafonnée attend le bon type de créneau (vidéo aux heures « vidéo »)."""
@@ -319,7 +324,10 @@ def remplir(essai=False, limite=None):
             if ok:  # seul le plafond du jour bloque : créneau suivant
                 continue
             break
-        targets = cibles(comptes, it)
+        targets = [c for c in cibles(comptes, it)
+                   if c["service"] != "youtube" or yt_jour[(c["id"], when.date())] < yt_max]
+        if not targets:
+            continue
         besoin = place(it)
         if essai:
             st = [c["service"] for c in targets if stories_pour(c, it)]
@@ -328,6 +336,9 @@ def remplir(essai=False, limite=None):
             for cid, k in besoin.items():
                 pending[cid] += k
             par_jour[(propre(it), when.date())] += 1
+            for c in targets:
+                if c["id"] in yt_ids:
+                    yt_jour[(c["id"], when.date())] += 1
             rest.remove(it)
             continue
         done = {}
@@ -346,6 +357,9 @@ def remplir(essai=False, limite=None):
                 pending[cid] += k
             etat["posts"][it["id"]] = {"date": when.isoformat(), "canaux": done}
             par_jour[(propre(it), when.date())] += 1
+            for cid in done:
+                if cid in yt_ids:
+                    yt_jour[(cid, when.date())] += 1
             ecrire("etat.json", etat)
             rest.remove(it)
             n += 1
