@@ -30,6 +30,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_API_KEY_SOUSOU: ${{ secrets.BUFFER_API_KEY_SOUSOU }}   # compte Buffer de la marque Sousou
           BUFFER_API_KEY_WOOLIB: ${{ secrets.BUFFER_API_KEY_WOOLIB }}   # vide tant que le compte Woolib n'existe pas
+          BUFFER_API_KEY_GOOGLE: ${{ secrets.BUFFER_API_KEY_GOOGLE }}   # compte Buffer de la fiche Google (ilotech.contact)
         run: python3 outils/planif_buffer.py
 
       - name: Prévenir ILO Central
