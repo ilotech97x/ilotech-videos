@@ -1541,6 +1541,22 @@
     "6b0faa798541f09ecb16dd0c": "6b1fbfae3b7c0b07735f87f3",
     "6b0faa798541f09ecb16dd0c:story": "6b1fbfaeb16071c04eaba32c"
    }
+  },
+  "f12-sousou-rappel": {
+   "date": "2026-12-17T08:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b20f1bb80293ebbbd42c8b4",
+    "6b0faa798541f09ecb16dd0c": "6b20f1bc74ffe4dab464b4aa",
+    "6b0faa798541f09ecb16dd0c:story": "6b20f1bca5cb3e7f61104113"
+   }
+  },
+  "f12-t3-sousou-noel": {
+   "date": "2026-12-18T08:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b20f1bda5cb3e7f61104114",
+    "6b0faa798541f09ecb16dd0c": "6b20f1bda5cb3e7f61104115",
+    "6b0faa798541f09ecb16dd0c:story": "6b20f1bdb81aed2a34681ae1"
+   }
   }
  },
  "google": {

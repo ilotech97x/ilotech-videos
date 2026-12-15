@@ -507,3 +507,11 @@
 2026-12-14 06:06:38  OK Buffer f12-sousou-diaspora → tiktok le 16/12 08:00
 2026-12-14 06:06:38  OK Buffer f12-sousou-diaspora → instagram le 16/12 08:00
 2026-12-14 06:06:39  OK Buffer f12-sousou-diaspora → instagram story le 16/12 08:05
+2026-12-15 03:52:27  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-15 03:52:27  ATTENTION : plus que 2 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-15 03:52:27  OK Buffer f12-sousou-rappel → tiktok le 17/12 08:00
+2026-12-15 03:52:28  OK Buffer f12-sousou-rappel → instagram le 17/12 08:00
+2026-12-15 03:52:28  OK Buffer f12-sousou-rappel → instagram story le 17/12 08:05
+2026-12-15 03:52:29  OK Buffer f12-t3-sousou-noel → tiktok le 18/12 08:00
+2026-12-15 03:52:29  OK Buffer f12-t3-sousou-noel → instagram le 18/12 08:00
+2026-12-15 03:52:29  OK Buffer f12-t3-sousou-noel → instagram story le 18/12 08:05
