@@ -515,3 +515,5 @@
 2026-12-15 03:52:29  OK Buffer f12-t3-sousou-noel → tiktok le 18/12 08:00
 2026-12-15 03:52:29  OK Buffer f12-t3-sousou-noel → instagram le 18/12 08:00
 2026-12-15 03:52:29  OK Buffer f12-t3-sousou-noel → instagram story le 18/12 08:05
+2026-12-15 12:08:54  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-15 12:08:54  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
