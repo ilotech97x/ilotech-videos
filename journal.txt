@@ -538,3 +538,6 @@
 2026-12-18 10:55:52  ERREUR Buffer m-ilotech-coupure : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.
 2026-12-18 10:55:53  OK Buffer m-ilotech-wifi → fiche Google le 23/12 12:00
 2026-12-18 10:55:54  OK Buffer m-ilotech-coupure → fiche Google le 26/12 12:00
+2026-12-18 12:26:24  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-18 12:26:24  ATTENTION : plus que 5 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-18 12:26:25  ERREUR Buffer m-ilotech-coupure : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.
