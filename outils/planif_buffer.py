@@ -124,9 +124,14 @@ def channels(cle=VAR):
 
 
 def par_marque():
-    """{marque: réseaux}. IloTech toujours ; une autre marque seulement si sa clé est posée."""
+    """{marque: réseaux}. IloTech toujours ; une autre marque seulement si sa clé est posée
+    ET si elle n'est pas « en réserve » (reglages.json « marques_en_reserve », décision d'Erwan du 18/12/2026 :
+    Woolib et La Kay Nou attendent, même avec une clé, tant qu'Erwan n'a pas dit le contraire)."""
     out = {"ilotech": [c for c in channels() if c["service"] in CONF["services"]]}
+    reserve = set(CONF.get("marques_en_reserve", []))
     for m, var in COMPTES.items():
+        if m in reserve:
+            continue
         if lire_cle(var):
             out[m] = [c for c in channels(var) if c["service"] in CONF["services"]]
     return out

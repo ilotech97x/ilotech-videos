@@ -27,5 +27,9 @@
   "sousou": 1,
   "woolib": 1,
   "lakaynou": 1
- }
+ },
+ "marques_en_reserve": [
+  "woolib",
+  "lakaynou"
+ ]
 }
