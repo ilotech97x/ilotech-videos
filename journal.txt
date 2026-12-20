@@ -547,3 +547,10 @@
 2026-12-19 11:32:57  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
 2026-12-19 21:16:18  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-19 21:16:18  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-12-20 11:44:03  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-20 11:44:03  ATTENTION : plus que 5 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-20 11:44:03  OK Buffer m-ilotech-coupure → youtube le 20/12 14:00
+2026-12-20 11:44:04  OK Buffer m-ilotech-coupure → tiktok le 20/12 14:00
+2026-12-20 11:44:05  OK Buffer m-ilotech-coupure → instagram le 20/12 14:00
+2026-12-20 11:44:05  OK Buffer m-ilotech-coupure → instagram story le 20/12 14:05
+2026-12-20 11:44:05  ERREUR Buffer m-ilotech-arnaque : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.

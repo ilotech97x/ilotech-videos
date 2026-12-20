@@ -1566,6 +1566,15 @@
     "6ac823306a5c39ccb65921b2": "6b254977cfbb9784f4bc2ad2",
     "6ac823306a5c39ccb65921b2:story": "6b254978cfbb9784f4bc2ad3"
    }
+  },
+  "m-ilotech-coupure": {
+   "date": "2026-12-20T14:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b27f7c3544619e1601b1fbc",
+    "6ac8472a6a5c39ccb65aad3d": "6b27f7c4c7a6e541bd46d46d",
+    "6ac823306a5c39ccb65921b2": "6b27f7c4544619e1601b1fbe",
+    "6ac823306a5c39ccb65921b2:story": "6b27f7c5ba690c34a15727b0"
+   }
   }
  },
  "google": {
