@@ -557,3 +557,6 @@
 2026-12-20 11:45:41  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-20 11:45:41  ATTENTION : plus que 4 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
 2026-12-20 11:45:41  ERREUR Buffer m-ilotech-arnaque : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.
+2026-12-20 21:26:50  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-20 21:26:50  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-12-20 21:26:50  OK Buffer m-ilotech-arnaque → fiche Google le 29/12 12:00
