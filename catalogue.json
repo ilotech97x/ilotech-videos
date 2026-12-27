@@ -1,6 +1,42 @@
 {
  "contenus": [
   {
+   "id": "m-ilotech-wifi-ui-2712",
+   "kind": "video",
+   "fichiers": [
+    "videos/m-ilotech-wifi-ui-2712-8f983fbf.mp4"
+   ],
+   "sig": "8f983fbf",
+   "titre": "Wi-Fi parfait au salon, zéro barre dans la chambre ?",
+   "couverture": "images/m-ilotech-wifi-ui-2712-8f983fbf/couverture.jpg",
+   "tiktok": "Wi-Fi parfait au salon… zéro barre dans la chambre ? On diagnostique, on place, on teste pièce par pièce. Commentez WIFI et on vous répond sur WhatsApp, lien en bio. #IloTech #WiFi #Martinique #DepannageInformatique #972",
+   "instagram": "Wi-Fi parfait au salon… zéro barre dans la chambre ? On diagnostique, on place, on teste pièce par pièce. Commentez WIFI et on vous répond sur WhatsApp, lien en bio. #IloTech #WiFi #Martinique #DepannageInformatique #972",
+   "facebook": "Wi-Fi parfait au salon… zéro barre dans la chambre ? On diagnostique, on place, on teste pièce par pièce. Commentez WIFI et on vous répond sur WhatsApp, lien en bio. #IloTech #WiFi #Martinique #DepannageInformatique #972",
+   "youtube": "Wi-Fi parfait au salon… zéro barre dans la chambre ? On diagnostique, on place, on teste pièce par pièce. Commentez WIFI et on vous répond sur WhatsApp, lien en bio. #IloTech #WiFi #Martinique #DepannageInformatique #972",
+   "yt_title": "Wi-Fi parfait au salon, zéro barre dans la chambre ?",
+   "ia": true,
+   "compte": "ilotech",
+   "externe": true
+  },
+  {
+   "id": "m-sousou-cahier-2712",
+   "kind": "video",
+   "fichiers": [
+    "videos/m-sousou-cahier-2712-e6276b14.mp4"
+   ],
+   "sig": "e6276b14",
+   "titre": "Pourquoi l'argent de la tontine se perd dans les cahiers ?",
+   "couverture": "images/m-sousou-cahier-2712-e6276b14/couverture.jpg",
+   "tiktok": "Pourquoi l'argent de la tontine se perd dans les cahiers ? Tours, rappels, validations : le cercle en clair. L'appli ne touche jamais l'argent, elle organise — vous gardez la main. Lien en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "instagram": "Pourquoi l'argent de la tontine se perd dans les cahiers ? Tours, rappels, validations : le cercle en clair. L'appli ne touche jamais l'argent, elle organise — vous gardez la main. Lien en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "facebook": "Pourquoi l'argent de la tontine se perd dans les cahiers ? Tours, rappels, validations : le cercle en clair. L'appli ne touche jamais l'argent, elle organise — vous gardez la main. Lien en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "youtube": "Pourquoi l'argent de la tontine se perd dans les cahiers ? Tours, rappels, validations : le cercle en clair. L'appli ne touche jamais l'argent, elle organise — vous gardez la main. Lien en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "yt_title": "Pourquoi l'argent de la tontine se perd dans les cahiers ?",
+   "ia": true,
+   "compte": "sousou",
+   "externe": true
+  },
+  {
    "id": "p-woolib-livreur",
    "kind": "video",
    "fichiers": [
