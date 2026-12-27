@@ -595,3 +595,20 @@
 2026-12-27 17:47:39  OK Buffer m-sousou-cahier-2712 → tiktok le 28/12 08:00
 2026-12-27 17:47:40  ERREUR Buffer m-sousou-cahier-2712 : instagram : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
 2026-12-27 17:47:41  OK Buffer m-ilotech-wifi-ui-2712 → fiche Google le 01/01 12:00
+2026-12-27 19:46:43  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-27 19:46:43  ATTENTION : plus que 7 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-27 19:46:44  OK Buffer m-sousou-cahier-2712 → tiktok le 28/12 08:00
+2026-12-27 19:46:44  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2026-12-27 19:46:45  OK Buffer f13-ilotech-pc-carton → youtube le 28/12 18:30
+2026-12-27 19:46:45  OK Buffer f13-ilotech-pc-carton → tiktok le 28/12 18:30
+2026-12-27 19:46:45  OK Buffer f13-ilotech-pc-carton → instagram le 28/12 18:30
+2026-12-27 19:46:46  OK Buffer f13-ilotech-pc-carton → instagram story le 28/12 18:35
+2026-12-27 19:46:46  OK Buffer f13-b-ilotech-telephone-riz → youtube le 29/12 08:00
+2026-12-27 19:46:47  OK Buffer f13-b-ilotech-telephone-riz → tiktok le 29/12 08:00
+2026-12-27 19:46:47  OK Buffer f13-b-ilotech-telephone-riz → instagram le 29/12 08:00
+2026-12-27 19:46:47  OK Buffer f13-b-ilotech-telephone-riz → instagram story le 29/12 08:05
+2026-12-27 19:46:48  OK Buffer f13-ilotech-photos-effacees → youtube le 30/12 08:00
+2026-12-27 19:46:48  OK Buffer f13-ilotech-photos-effacees → tiktok le 30/12 08:00
+2026-12-27 19:46:49  OK Buffer f13-ilotech-photos-effacees → instagram le 30/12 08:00
+2026-12-27 19:46:49  OK Buffer f13-ilotech-photos-effacees → instagram story le 30/12 08:05
+2026-12-27 19:46:50  OK Buffer f13-ilotech-pc-carton → fiche Google le 04/01 12:00

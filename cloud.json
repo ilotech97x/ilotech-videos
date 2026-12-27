@@ -1,6 +1,9 @@
 {
- "dernier_passage": "2026-12-27T17:47:41-04:00",
- "ok": false,
- "programmes": 1,
- "message": "instagram : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+ "dernier_passage": "2026-12-27T19:46:50-04:00",
+ "ok": true,
+ "programmes": 4,
+ "message": "ok",
+ "reseaux_coupes": [
+  "instagram sousou"
+ ]
 }
