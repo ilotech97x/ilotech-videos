@@ -1608,6 +1608,15 @@
     "6b0faa798541f09ecb16dd0c": "6b286d860a2e7b2b42a853bf",
     "6b0faa798541f09ecb16dd0c:story": "6b286d871ade8fa540d253ea"
    }
+  },
+  "m-ilotech-wifi-ui-2712": {
+   "date": "2026-12-27T20:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b31877965381f754b62ef65",
+    "6ac8472a6a5c39ccb65aad3d": "6b318779becfa98201a65eba",
+    "6ac823306a5c39ccb65921b2": "6b31877a65381f754b62ef67",
+    "6ac823306a5c39ccb65921b2:story": "6b31877bbecfa98201a65ebc"
+   }
   }
  },
  "google": {
@@ -1635,6 +1644,10 @@
    "m-ilotech-arnaque": {
     "date": "2026-12-29T12:00:00-04:00",
     "post": "6b28805a1ade8fa540d89b2f"
+   },
+   "m-ilotech-wifi-ui-2712": {
+    "date": "2027-01-01T12:00:00-04:00",
+    "post": "6b31877c7b4f623d92a03fe7"
    }
   }
  }

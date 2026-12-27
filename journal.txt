@@ -586,3 +586,12 @@
 2026-12-26 21:45:52  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
 2026-12-27 13:03:15  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-27 13:03:15  Buffer : file pleine ou plus rien à programmer (0 contenus en ligne en réserve)
+2026-12-27 17:47:36  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-27 17:47:36  ATTENTION : plus que 2 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-27 17:47:37  OK Buffer m-ilotech-wifi-ui-2712 → youtube le 27/12 20:00
+2026-12-27 17:47:38  OK Buffer m-ilotech-wifi-ui-2712 → tiktok le 27/12 20:00
+2026-12-27 17:47:38  OK Buffer m-ilotech-wifi-ui-2712 → instagram le 27/12 20:00
+2026-12-27 17:47:39  OK Buffer m-ilotech-wifi-ui-2712 → instagram story le 27/12 20:05
+2026-12-27 17:47:39  OK Buffer m-sousou-cahier-2712 → tiktok le 28/12 08:00
+2026-12-27 17:47:40  ERREUR Buffer m-sousou-cahier-2712 : instagram : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+2026-12-27 17:47:41  OK Buffer m-ilotech-wifi-ui-2712 → fiche Google le 01/01 12:00
