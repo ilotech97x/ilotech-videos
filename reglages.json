@@ -10,7 +10,6 @@
  ],
  "heures_video": [
   "08:00",
-  "12:00",
   "18:30",
   "20:00"
  ],
@@ -24,6 +23,7 @@
  "image_couverture_ms": 1500,
  "url_hebergement": "https://raw.githubusercontent.com/ilotech97x/ilotech-videos/main",
  "max_par_jour_marque": {
+  "ilotech": 1,
   "sousou": 1,
   "woolib": 1,
   "lakaynou": 1

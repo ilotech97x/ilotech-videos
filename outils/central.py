@@ -45,6 +45,9 @@ def releves():
     if cloud.get("ok") is False:
         lot.append({"type": "alerte", "cle": "robot-buffer-erreur",
                     "donnees": {"message": str(cloud.get("message") or "erreur inconnue")[:500]}})
+    elif cloud.get("reseaux_coupes"):
+        lot.append({"type": "alerte", "cle": "robot-buffer-erreur",
+                    "donnees": {"message": "À reconnecter dans Buffer : " + ", ".join(cloud["reseaux_coupes"])[:400]}})
     if reserve < 14:
         lot.append({"type": "alerte", "cle": "reserve-basse",
                     "donnees": {"message": f"Il reste {reserve} contenus en réserve : prévoir une nouvelle fournée."}})

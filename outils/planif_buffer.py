@@ -137,8 +137,20 @@ def par_marque():
     return out
 
 
+COUPES = {}  # réseaux déconnectés de Buffer vus pendant ce passage : {id du réseau: nom}. On les saute, les autres continuent (27/12/2026)
+
+
+def coupe(c, it, e):
+    """Vrai si l'erreur dit que le réseau est déconnecté de Buffer (à reconnecter à la main) ; il est alors sauté jusqu'à la fin du passage."""
+    if "disconnected" not in str(e).lower():
+        return False
+    COUPES[c["id"]] = f"{c['service']} {marque(it)}"
+    log(f"RÉSEAU COUPÉ : {COUPES[c['id']]}, à reconnecter dans Buffer ; les autres réseaux continuent")
+    return True
+
+
 def cibles(comptes, it):
-    return [c for c in comptes.get(marque(it), []) if compatible(c, it)]
+    return [c for c in comptes.get(marque(it), []) if compatible(c, it) and c["id"] not in COUPES]
 
 
 def liens(it):
@@ -260,6 +272,8 @@ def completer(etat, comptes, now, cat):
                 ecrire("etat.json", etat)
                 log(f"OK Buffer {cid} → {c['service']} le {when:%d/%m %H:%M} (complément)")
             except Exception as e:
+                if coupe(c, it, e):
+                    continue
                 log(f"ERREUR complément {cid} → {c['service']} : {e}")
                 return [str(e)]
     return []
@@ -349,7 +363,12 @@ def remplir(essai=False, limite=None):
         done = {}
         try:
             for c in targets:
-                done[c["id"]] = post_one(c, it, utc(when), liens(it))
+                try:
+                    done[c["id"]] = post_one(c, it, utc(when), liens(it))
+                except RuntimeError as e:
+                    if coupe(c, it, e):
+                        continue
+                    raise
                 log(f"OK Buffer {it['id']} → {c['service']} le {when:%d/%m %H:%M}")
                 if stories_pour(c, it):
                     quand = when + dt.timedelta(minutes=5)
@@ -358,6 +377,9 @@ def remplir(essai=False, limite=None):
                         log(f"OK Buffer {it['id']} → {c['service']} story le {quand:%d/%m %H:%M}")
                     except Exception as e:
                         log(f"STORY IGNORÉE {it['id']} → {c['service']} : {e}")
+            if not done:  # tous ses réseaux sont coupés : ce contenu attend, on passe au suivant
+                rest.remove(it)
+                continue
             for cid, k in besoin.items():
                 pending[cid] += k
             etat["posts"][it["id"]] = {"date": when.isoformat(), "canaux": done}
@@ -480,7 +502,8 @@ def main():
         log(f"ERREUR fiche Google : {e}")
     if not essai:
         ecrire("cloud.json", {"dernier_passage": dt.datetime.now(MQ).isoformat(timespec="seconds"), "ok": not erreurs,
-                              "programmes": n, "message": "; ".join(erreurs)[:500] or "ok"})
+                              "programmes": n, "message": "; ".join(erreurs)[:500] or "ok",
+                              "reseaux_coupes": sorted(COUPES.values())})
     return 1 if erreurs else 0  # échec → GitHub envoie un e-mail d'alerte
 
 
