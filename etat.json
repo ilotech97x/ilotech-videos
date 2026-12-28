@@ -1692,6 +1692,18 @@
    "canaux": {
     "6b187ef85ead0a865d61233f": "6b31b3267b4f623d92b0cc9b"
    }
+  },
+  "f15-sousou-etaler": {
+   "date": "2027-01-03T08:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b31dc84d04507edc8c0aaa0"
+   }
+  },
+  "f15-sousou-remplacant": {
+   "date": "2027-01-04T08:00:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b31dc8465381f754b83572b"
+   }
   }
  },
  "google": {
