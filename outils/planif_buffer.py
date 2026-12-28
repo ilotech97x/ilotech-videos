@@ -332,7 +332,14 @@ def remplir(essai=False, limite=None):
         return 0, erreurs
     if len(rest) < 9:
         log(f"ATTENTION : plus que {len(rest)} contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)")
-    last = max([dt.datetime.fromisoformat(p["date"]) for p in etat["posts"].values()] + [now + dt.timedelta(hours=1)])
+    # on repart de la dernière date de la marque la moins avancée parmi celles qui ont de la place (sinon une file longue
+    # laissait des jours vides à l'autre, 28/12) ; le plafond par jour et par marque évite les doublons
+    fin = {m: max([dt.datetime.fromisoformat(p["date"]) for i, p in etat["posts"].items() if i in cat_id and propre(cat_id[i]) == m]
+                  + [now + dt.timedelta(hours=1)]) for m in {propre(x) for x in rest if place(x)}}
+    if fin and all(m in cap for m in fin):
+        last = min(fin.values())
+    else:
+        last = max([dt.datetime.fromisoformat(p["date"]) for p in etat["posts"].values()] + [now + dt.timedelta(hours=1)])
     gen = slots(last)
     n = 0
     for _ in range(tours):
