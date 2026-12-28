@@ -633,3 +633,6 @@
 2026-12-27 20:56:13  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
 2026-12-27 20:56:13  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-27 20:56:13  ATTENTION : plus que 3 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-27 22:16:35  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2026-12-27 22:16:35  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-27 22:16:35  ATTENTION : plus que 3 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
