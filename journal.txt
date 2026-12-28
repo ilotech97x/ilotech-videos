@@ -612,3 +612,17 @@
 2026-12-27 19:46:49  OK Buffer f13-ilotech-photos-effacees → instagram le 30/12 08:00
 2026-12-27 19:46:49  OK Buffer f13-ilotech-photos-effacees → instagram story le 30/12 08:05
 2026-12-27 19:46:50  OK Buffer f13-ilotech-pc-carton → fiche Google le 04/01 12:00
+2026-12-27 20:07:55  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2026-12-27 20:07:55  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-27 20:07:55  ATTENTION : plus que 6 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
+2026-12-27 20:07:56  OK Buffer f14-sousou-depart → tiktok le 30/12 18:30
+2026-12-27 20:07:56  OK Buffer f13-b-ilotech-cle-usb → youtube le 31/12 08:00
+2026-12-27 20:07:57  OK Buffer f13-b-ilotech-cle-usb → tiktok le 31/12 08:00
+2026-12-27 20:07:58  OK Buffer f13-b-ilotech-cle-usb → instagram le 31/12 08:00
+2026-12-27 20:07:58  OK Buffer f13-b-ilotech-cle-usb → instagram story le 31/12 08:05
+2026-12-27 20:07:59  OK Buffer f14-sousou-organisatrice → tiktok le 31/12 18:30
+2026-12-27 20:08:00  OK Buffer f13-ilotech-imprimante → youtube le 01/01 08:00
+2026-12-27 20:08:00  OK Buffer f13-ilotech-imprimante → tiktok le 01/01 08:00
+2026-12-27 20:08:01  OK Buffer f13-ilotech-imprimante → instagram le 01/01 08:00
+2026-12-27 20:08:01  OK Buffer f13-ilotech-imprimante → instagram story le 01/01 08:05
+2026-12-27 20:08:02  OK Buffer f14-sousou-pause → tiktok le 01/01 18:30

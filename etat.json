@@ -1650,6 +1650,42 @@
     "6ac823306a5c39ccb65921b2": "6b31a369ff2c8162da9b554d",
     "6ac823306a5c39ccb65921b2:story": "6b31a36931208f43e1c0ac6d"
    }
+  },
+  "f14-sousou-depart": {
+   "date": "2026-12-30T18:30:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b31a85c463a1e36789f87cd"
+   }
+  },
+  "f13-b-ilotech-cle-usb": {
+   "date": "2026-12-31T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b31a85c65381f754b6fba8c",
+    "6ac8472a6a5c39ccb65aad3d": "6b31a85dd04507edc8adc55c",
+    "6ac823306a5c39ccb65921b2": "6b31a85dd04507edc8adc566",
+    "6ac823306a5c39ccb65921b2:story": "6b31a85e31208f43e1c288a3"
+   }
+  },
+  "f14-sousou-organisatrice": {
+   "date": "2026-12-31T18:30:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b31a85f7b4f623d92ac96b8"
+   }
+  },
+  "f13-ilotech-imprimante": {
+   "date": "2027-01-01T08:00:00-04:00",
+   "canaux": {
+    "6aca4de46a5c39ccb6721c49": "6b31a860d04507edc8adc5fe",
+    "6ac8472a6a5c39ccb65aad3d": "6b31a860cd21efd262cdfc9f",
+    "6ac823306a5c39ccb65921b2": "6b31a8617b4f623d92ac96f6",
+    "6ac823306a5c39ccb65921b2:story": "6b31a86165381f754b6fbca6"
+   }
+  },
+  "f14-sousou-pause": {
+   "date": "2027-01-01T18:30:00-04:00",
+   "canaux": {
+    "6b187ef85ead0a865d61233f": "6b31a862cd21efd262cdfca6"
+   }
   }
  },
  "google": {
