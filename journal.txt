@@ -641,3 +641,6 @@
 2026-12-27 23:50:27  ATTENTION : plus que 8 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
 2026-12-27 23:50:28  OK Buffer f15-sousou-etaler → tiktok le 03/01 08:00
 2026-12-27 23:50:28  OK Buffer f15-sousou-remplacant → tiktok le 04/01 08:00
+2026-12-28 00:08:27  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2026-12-28 00:08:27  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-28 00:08:27  ATTENTION : plus que 7 contenus en ligne en réserve, il faut allumer le PC (fabrique + réserve)
