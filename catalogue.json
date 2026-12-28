@@ -1,6 +1,60 @@
 {
  "contenus": [
   {
+   "id": "m-ilotech-google-invisible-2712",
+   "kind": "video",
+   "fichiers": [
+    "videos/m-ilotech-google-invisible-2712-0296dd01.mp4"
+   ],
+   "sig": "0296dd01",
+   "titre": "Ton commerce est invisible sur Google ?",
+   "couverture": "images/m-ilotech-google-invisible-2712-0296dd01/couverture.jpg",
+   "tiktok": "Ton commerce est invisible sur Google ? Tu postes plus souvent ? Raté : c'est ta fiche, tes avis, tes mots-clés. On ne poste pas plus, on se rend trouvable. Ton commerce apparaît sur Google ? Dis-le en commentaire, commente GOOGLE et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #CommerceLocal #Google #972",
+   "instagram": "Ton commerce est invisible sur Google ? Tu postes plus souvent ? Raté : c'est ta fiche, tes avis, tes mots-clés. On ne poste pas plus, on se rend trouvable. Ton commerce apparaît sur Google ? Dis-le en commentaire, commente GOOGLE et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #CommerceLocal #Google #972",
+   "facebook": "Ton commerce est invisible sur Google ? Tu postes plus souvent ? Raté : c'est ta fiche, tes avis, tes mots-clés. On ne poste pas plus, on se rend trouvable. Ton commerce apparaît sur Google ? Dis-le en commentaire, commente GOOGLE et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #CommerceLocal #Google #972",
+   "youtube": "Ton commerce est invisible sur Google ? Tu postes plus souvent ? Raté : c'est ta fiche, tes avis, tes mots-clés. On ne poste pas plus, on se rend trouvable. Ton commerce apparaît sur Google ? Dis-le en commentaire, commente GOOGLE et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #CommerceLocal #Google #972",
+   "yt_title": "Ton commerce est invisible sur Google ?",
+   "ia": true,
+   "compte": "ilotech",
+   "externe": true
+  },
+  {
+   "id": "m-ilotech-assistant-ia-2712",
+   "kind": "video",
+   "fichiers": [
+    "videos/m-ilotech-assistant-ia-2712-24ef7c16.mp4"
+   ],
+   "sig": "24ef7c16",
+   "titre": "Tu réponds aux mêmes messages toute la journée ?",
+   "couverture": "images/m-ilotech-assistant-ia-2712-24ef7c16/couverture.jpg",
+   "tiktok": "Tu réponds aux mêmes messages toute la journée ? Tu embauches ? Raté : un assistant IA répond, trie, prépare, tu valides. Ton temps pour tes clients, pas pour ta boîte mail. Combien de messages répétés par jour ? Dis-le en commentaire, commente ASSISTANT et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #Automatisation #IA #972",
+   "instagram": "Tu réponds aux mêmes messages toute la journée ? Tu embauches ? Raté : un assistant IA répond, trie, prépare, tu valides. Ton temps pour tes clients, pas pour ta boîte mail. Combien de messages répétés par jour ? Dis-le en commentaire, commente ASSISTANT et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #Automatisation #IA #972",
+   "facebook": "Tu réponds aux mêmes messages toute la journée ? Tu embauches ? Raté : un assistant IA répond, trie, prépare, tu valides. Ton temps pour tes clients, pas pour ta boîte mail. Combien de messages répétés par jour ? Dis-le en commentaire, commente ASSISTANT et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #Automatisation #IA #972",
+   "youtube": "Tu réponds aux mêmes messages toute la journée ? Tu embauches ? Raté : un assistant IA répond, trie, prépare, tu valides. Ton temps pour tes clients, pas pour ta boîte mail. Combien de messages répétés par jour ? Dis-le en commentaire, commente ASSISTANT et on te répond sur WhatsApp, lien en bio. #IloTech #Martinique #Automatisation #IA #972",
+   "yt_title": "Tu réponds aux mêmes messages toute la journée ?",
+   "ia": true,
+   "compte": "ilotech",
+   "externe": true
+  },
+  {
+   "id": "m-sousou-tour-qui-2712",
+   "kind": "video",
+   "fichiers": [
+    "videos/m-sousou-tour-qui-2712-e813a2f7.mp4"
+   ],
+   "sig": "e813a2f7",
+   "titre": "Le tour de qui cette semaine ?",
+   "couverture": "images/m-sousou-tour-qui-2712-e813a2f7/couverture.jpg",
+   "tiktok": "Le tour de qui cette semaine ? Tu cherches dans le cahier ? Raté : tout est dans l'appli, et l'appli ne touche jamais l'argent, elle organise. Le cahier se perd, le cercle reste clair. Vous suivez vos tours comment, vous ? Dis-le en commentaire, lien WhatsApp en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "instagram": "Le tour de qui cette semaine ? Tu cherches dans le cahier ? Raté : tout est dans l'appli, et l'appli ne touche jamais l'argent, elle organise. Le cahier se perd, le cercle reste clair. Vous suivez vos tours comment, vous ? Dis-le en commentaire, lien WhatsApp en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "facebook": "Le tour de qui cette semaine ? Tu cherches dans le cahier ? Raté : tout est dans l'appli, et l'appli ne touche jamais l'argent, elle organise. Le cahier se perd, le cercle reste clair. Vous suivez vos tours comment, vous ? Dis-le en commentaire, lien WhatsApp en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "youtube": "Le tour de qui cette semaine ? Tu cherches dans le cahier ? Raté : tout est dans l'appli, et l'appli ne touche jamais l'argent, elle organise. Le cahier se perd, le cercle reste clair. Vous suivez vos tours comment, vous ? Dis-le en commentaire, lien WhatsApp en bio. #Sousou #Tontine #Martinique #Organisation #Cercle",
+   "yt_title": "Le tour de qui cette semaine ?",
+   "ia": true,
+   "compte": "sousou",
+   "externe": true
+  },
+  {
    "id": "m-ilotech-wifi-ui-2712",
    "kind": "video",
    "fichiers": [
