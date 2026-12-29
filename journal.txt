@@ -663,3 +663,8 @@
 2026-12-29 00:47:03  OK Buffer m-ilotech-google-invisible-2712 → tiktok le 02/01 08:00
 2026-12-29 00:47:04  OK Buffer m-ilotech-google-invisible-2712 → instagram le 02/01 08:00
 2026-12-29 00:47:04  OK Buffer m-ilotech-google-invisible-2712 → instagram story le 02/01 08:05
+2026-12-29 14:13:25  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2026-12-29 14:13:25  ERREUR complément m-ilotech-google-invisible-2712 → youtube : youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2026-12-29 14:13:25  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-29 14:13:25  ERREUR Buffer m-ilotech-assistant-ia-2712 : youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2026-12-29 14:13:26  OK Buffer m-ilotech-google-invisible-2712 → fiche Google le 07/01 12:00
