@@ -657,3 +657,9 @@
 2026-12-29 00:19:31  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
 2026-12-29 00:19:31  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-29 00:19:31  ERREUR Buffer m-ilotech-google-invisible-2712 : youtube : You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.
+2026-12-29 00:47:01  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2026-12-29 00:47:01  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2026-12-29 00:47:02  YOUTUBE PLEIN le 02/01 : m-ilotech-google-invisible-2712 part sans YouTube, nouvel essai au prochain passage
+2026-12-29 00:47:03  OK Buffer m-ilotech-google-invisible-2712 → tiktok le 02/01 08:00
+2026-12-29 00:47:04  OK Buffer m-ilotech-google-invisible-2712 → instagram le 02/01 08:00
+2026-12-29 00:47:04  OK Buffer m-ilotech-google-invisible-2712 → instagram story le 02/01 08:05

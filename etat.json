@@ -1716,6 +1716,15 @@
    "canaux": {
     "6b187ef85ead0a865d61233f": "6b3258ac08f19e7bb3f93502"
    }
+  },
+  "m-ilotech-google-invisible-2712": {
+   "date": "2027-01-02T08:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b333b474d86a6890eb9096b",
+    "6ac823306a5c39ccb65921b2": "6b333b4713c76ae0621c0a18",
+    "6ac823306a5c39ccb65921b2:story": "6b333b4813c76ae0621c0a74"
+   },
+   "sans_youtube": true
   }
  },
  "google": {
