@@ -149,6 +149,11 @@ def coupe(c, it, e):
     return True
 
 
+def youtube_plein(c, e):
+    """Vrai si YouTube (vu par Buffer) refuse une vidéo de plus ce jour-là : le contenu part quand même sur les autres réseaux (29/12/2026)."""
+    return c["service"] == "youtube" and "maximum number of posts" in str(e).lower()
+
+
 def cibles(comptes, it):
     return [c for c in comptes.get(marque(it), []) if compatible(c, it) and c["id"] not in COUPES]
 
@@ -269,10 +274,12 @@ def completer(etat, comptes, now, cat):
                 continue
             try:
                 p["canaux"][c["id"]] = post_one(c, it, utc(when), liens(it))
+                if c["service"] == "youtube":
+                    p.pop("sans_youtube", None)
                 ecrire("etat.json", etat)
                 log(f"OK Buffer {cid} → {c['service']} le {when:%d/%m %H:%M} (complément)")
             except Exception as e:
-                if coupe(c, it, e):
+                if youtube_plein(c, e) or coupe(c, it, e):  # YouTube : nouvel essai au prochain passage
                     continue
                 log(f"ERREUR complément {cid} → {c['service']} : {e}")
                 return [str(e)]
@@ -367,12 +374,17 @@ def remplir(essai=False, limite=None):
                     yt_jour[(c["id"], when.date())] += 1
             rest.remove(it)
             continue
-        done = {}
+        done, refus_yt = {}, False
         try:
             for c in targets:
                 try:
                     done[c["id"]] = post_one(c, it, utc(when), liens(it))
                 except RuntimeError as e:
+                    if youtube_plein(c, e):
+                        refus_yt = True
+                        yt_jour[(c["id"], when.date())] = yt_max
+                        log(f"YOUTUBE PLEIN le {when:%d/%m} : {it['id']} part sans YouTube, nouvel essai au prochain passage")
+                        continue
                     if coupe(c, it, e):
                         continue
                     raise
@@ -385,11 +397,12 @@ def remplir(essai=False, limite=None):
                     except Exception as e:
                         log(f"STORY IGNORÉE {it['id']} → {c['service']} : {e}")
             if not done:  # tous ses réseaux sont coupés : ce contenu attend, on passe au suivant
-                rest.remove(it)
+                if not refus_yt:
+                    rest.remove(it)
                 continue
             for cid, k in besoin.items():
                 pending[cid] += k
-            etat["posts"][it["id"]] = {"date": when.isoformat(), "canaux": done}
+            etat["posts"][it["id"]] = {"date": when.isoformat(), "canaux": done, **({"sans_youtube": True} if refus_yt else {})}
             par_jour[(propre(it), when.date())] += 1
             for cid in done:
                 if cid in yt_ids:
