@@ -693,3 +693,6 @@
 2026-12-31 10:56:29  YOUTUBE REFUSÉ par Buffer : youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 2026-12-31 10:56:29  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2026-12-31 10:56:29  OK Buffer b3d-sousou-cahier-largue → tiktok le 07/01 08:00
+2026-12-31 14:00:38  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2026-12-31 14:00:42  YOUTUBE REFUSÉ par Buffer : youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2026-12-31 14:00:42  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
