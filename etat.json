@@ -1741,6 +1741,15 @@
     "6ac823306a5c39ccb65921b2": "6b35e440897ea29066e32599",
     "6ac823306a5c39ccb65921b2:story": "6b35e440897ea29066e325a4"
    }
+  },
+  "b3d-ilotech-un-pourcent": {
+   "date": "2026-12-31T20:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b366d010ddb17bb3e79adef",
+    "6ac823306a5c39ccb65921b2": "6b366d02897ea290661df407",
+    "6ac823306a5c39ccb65921b2:story": "6b366d04e2ea5b483657c5d9"
+   },
+   "sans_youtube": true
   }
  },
  "google": {
