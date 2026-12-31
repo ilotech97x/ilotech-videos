@@ -150,8 +150,15 @@ def coupe(c, it, e):
 
 
 def youtube_plein(c, e):
-    """Vrai si YouTube (vu par Buffer) refuse une vidéo de plus ce jour-là : le contenu part quand même sur les autres réseaux (29/12/2026)."""
-    return c["service"] == "youtube" and "maximum number of posts" in str(e).lower()
+    """Vrai pour tout refus de YouTube par Buffer : le contenu part quand même sur les autres réseaux (29/12/2026).
+    31/12 : Buffer ne publie plus sur YouTube en formule gratuite ; le réseau est alors sauté jusqu'à la fin du passage
+    (l'envoi direct du PC, journal-pc/youtube_marque.py, prend le relais une fois la chaîne reliée)."""
+    if c["service"] != "youtube":
+        return False
+    if "free plan" in str(e).lower() and c["id"] not in COUPES:
+        COUPES[c["id"]] = "youtube (plus dans la formule gratuite de Buffer)"
+    log(f"YOUTUBE REFUSÉ par Buffer : {str(e)[:160]}")
+    return True
 
 
 def cibles(comptes, it):
@@ -383,7 +390,7 @@ def remplir(essai=False, limite=None):
                     if youtube_plein(c, e):
                         refus_yt = True
                         yt_jour[(c["id"], when.date())] = yt_max
-                        log(f"YOUTUBE PLEIN le {when:%d/%m} : {it['id']} part sans YouTube, nouvel essai au prochain passage")
+                        log(f"{it['id']} ({when:%d/%m}) part sans YouTube, nouvel essai au prochain passage")
                         continue
                     if coupe(c, it, e):
                         continue
