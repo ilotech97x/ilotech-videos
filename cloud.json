@@ -1,9 +1,10 @@
 {
- "dernier_passage": "2026-12-30T22:54:16-04:00",
- "ok": false,
- "programmes": 0,
- "message": "youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.; youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+ "dernier_passage": "2026-12-31T01:12:33-04:00",
+ "ok": true,
+ "programmes": 2,
+ "message": "ok",
  "reseaux_coupes": [
-  "instagram sousou"
+  "instagram sousou",
+  "youtube (plus dans la formule gratuite de Buffer)"
  ]
 }

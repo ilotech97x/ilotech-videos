@@ -1725,6 +1725,22 @@
     "6ac823306a5c39ccb65921b2:story": "6b333b4813c76ae0621c0a74"
    },
    "sans_youtube": true
+  },
+  "m-ilotech-assistant-ia-2712": {
+   "date": "2027-01-03T08:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b35e43e1ce30ac4b74b5ec9",
+    "6ac823306a5c39ccb65921b2": "6b35e43e066df54c82e3c540",
+    "6ac823306a5c39ccb65921b2:story": "6b35e43f2d966fc1e30101f0"
+   }
+  },
+  "a-ilotech-marketing-google-2812": {
+   "date": "2027-01-04T08:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b35e43f897ea29066e32598",
+    "6ac823306a5c39ccb65921b2": "6b35e440897ea29066e32599",
+    "6ac823306a5c39ccb65921b2:story": "6b35e440897ea29066e325a4"
+   }
   }
  },
  "google": {
