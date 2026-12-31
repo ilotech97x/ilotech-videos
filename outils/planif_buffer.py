@@ -222,6 +222,11 @@ def pick(rest, when):
     return rest[0] if rest else None
 
 
+def en_3d(cid):
+    """Vidéo 3D d'après son identifiant : b3d-… (sketchs Blender), t3-… ou f12-t3-… (scènes 3D)."""
+    return any(m in ("b3d", "t3") for m in cid.split("-")[:2])
+
+
 def compatible(c, it):
     """YouTube (Shorts) ne prend que les vidéos ; les autres comptes prennent tout."""
     return c["service"] != "youtube" or it["kind"] == "video"
@@ -336,6 +341,27 @@ def remplir(essai=False, limite=None):
         video = when.strftime("%H:%M") in CONF["heures_video"]
         return par_jour[(propre(x), when.date())] < cap[propre(x)] and (x["kind"] == "video") == video
 
+    agenda = {}  # {marque: [(date, 3D ou non)]} : sert à ne jamais enchaîner deux vidéos 3D (demande d'Erwan du 30/12)
+    for i, p in etat["posts"].items():
+        if i in cat_id:
+            agenda.setdefault(propre(cat_id[i]), []).append((dt.datetime.fromisoformat(p["date"]), en_3d(i)))
+
+    def avant_3d(x, when):
+        """La publication précédente de la marque est-elle en 3D ?"""
+        passe = [a for a in agenda.get(propre(x), []) if a[0] < when]
+        return bool(passe) and max(passe)[1]
+
+    def alterne(x, when):
+        """Jamais deux 3D d'affilée. S'il ne reste QUE de la 3D, on attend qu'une 2D arrive ; à moins de 3 jours
+        de la date, on la laisse passer avec un jour de pause, pour ne pas laisser le compte muet."""
+        voisines = [a for a in agenda.get(propre(x), []) if a[1]]
+        if not en_3d(x["id"]) or not voisines:
+            return True
+        if min(abs((a[0].date() - when.date()).days) for a in voisines) < 2:
+            return False
+        reste_2d = any(not en_3d(y["id"]) and propre(y) == propre(x) for y in rest)
+        return not avant_3d(x, when) or (not reste_2d and when - now < dt.timedelta(days=3))
+
     def place(it):
         """Le post et sa story éventuelle tiennent-ils dans la file gratuite (10 par réseau) ?"""
         besoin = {c["id"]: 1 + stories_pour(c, it) for c in cibles(comptes, it) if c["id"] in pending}
@@ -355,11 +381,15 @@ def remplir(essai=False, limite=None):
     else:
         last = max([dt.datetime.fromisoformat(p["date"]) for p in etat["posts"].values()] + [now + dt.timedelta(hours=1)])
     gen = slots(last)
-    n = 0
-    for _ in range(tours):
+    n = essais = 0
+    for _ in range(420):  # 60 jours de créneaux : un créneau sauté ne compte pas (sinon une marque qui attend bloquait l'autre)
+        if essais >= tours:
+            break
         when = next(gen)
         ok = [x for x in rest if place(x)]
-        it = pick([x for x in ok if libre(x, when)], when)
+        # à égalité, on préfère changer de genre par rapport à la publication précédente de la marque (3D, 2D, 3D…)
+        it = pick(sorted((x for x in ok if libre(x, when) and alterne(x, when)),
+                         key=lambda x: en_3d(x["id"]) == avant_3d(x, when)), when)
         if not it:
             if ok:  # seul le plafond du jour bloque : créneau suivant
                 continue
@@ -368,6 +398,7 @@ def remplir(essai=False, limite=None):
                    if c["service"] != "youtube" or yt_jour[(c["id"], when.date())] < yt_max]
         if not targets:
             continue
+        essais += 1
         besoin = place(it)
         if essai:
             st = [c["service"] for c in targets if stories_pour(c, it)]
@@ -376,6 +407,7 @@ def remplir(essai=False, limite=None):
             for cid, k in besoin.items():
                 pending[cid] += k
             par_jour[(propre(it), when.date())] += 1
+            agenda.setdefault(propre(it), []).append((when, en_3d(it["id"])))
             for c in targets:
                 if c["id"] in yt_ids:
                     yt_jour[(c["id"], when.date())] += 1
@@ -411,6 +443,7 @@ def remplir(essai=False, limite=None):
                 pending[cid] += k
             etat["posts"][it["id"]] = {"date": when.isoformat(), "canaux": done, **({"sans_youtube": True} if refus_yt else {})}
             par_jour[(propre(it), when.date())] += 1
+            agenda.setdefault(propre(it), []).append((when, en_3d(it["id"])))
             for cid in done:
                 if cid in yt_ids:
                     yt_jour[(cid, when.date())] += 1
