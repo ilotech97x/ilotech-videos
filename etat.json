@@ -1778,6 +1778,14 @@
     "6ac8472a6a5c39ccb65aad3d": "6b38c3dd57624d7ef73d9350",
     "6ac823306a5c39ccb65921b2": "6b38c3de6f411e80c7f7b84d"
    }
+  },
+  "a-ilotech-wifi-maison-2812": {
+   "date": "2027-01-08T08:00:00-04:00",
+   "canaux": {
+    "6ac8472a6a5c39ccb65aad3d": "6b392d096f411e80c72a9e2a",
+    "6ac823306a5c39ccb65921b2": "6b392d0985d68a419ce4ab77",
+    "6ac823306a5c39ccb65921b2:story": "6b392d0a392b2fb2d363b477"
+   }
   }
  },
  "google": {

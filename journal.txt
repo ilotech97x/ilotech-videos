@@ -726,3 +726,9 @@
 2027-01-02 05:31:09  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
 2027-01-02 05:31:10  OK Buffer b3d-ilo-08-coupure → tiktok le 07/01 08:00
 2027-01-02 05:31:10  OK Buffer b3d-ilo-08-coupure → instagram le 07/01 08:00
+2027-01-02 12:59:52  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2027-01-02 12:59:52  YOUTUBE REFUSÉ par Buffer : youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2027-01-02 12:59:52  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
+2027-01-02 12:59:53  OK Buffer a-ilotech-wifi-maison-2812 → tiktok le 08/01 08:00
+2027-01-02 12:59:53  OK Buffer a-ilotech-wifi-maison-2812 → instagram le 08/01 08:00
+2027-01-02 12:59:54  OK Buffer a-ilotech-wifi-maison-2812 → instagram story le 08/01 08:05
