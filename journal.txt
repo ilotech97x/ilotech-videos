@@ -709,3 +709,6 @@
 2027-01-01 14:24:55  OK Buffer a-ilotech-assistant-ia-2812 → instagram le 06/01 08:00
 2027-01-01 14:24:55  OK Buffer a-ilotech-assistant-ia-2812 → instagram story le 06/01 08:05
 2027-01-01 14:24:56  OK Buffer b3d-ilotech-un-pourcent → fiche Google le 10/01 12:00
+2027-01-01 22:48:23  RÉSEAU COUPÉ : instagram sousou, à reconnecter dans Buffer ; les autres réseaux continuent
+2027-01-01 22:48:23  YOUTUBE REFUSÉ par Buffer : youtube : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2027-01-01 22:48:23  En attente d'un compte Buffer : lakaynou, woolib (clé BUFFER_API_KEY_LAKAYNOU, BUFFER_API_KEY_WOOLIB absente ou aucun réseau compatible)
