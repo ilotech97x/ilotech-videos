@@ -248,6 +248,8 @@ def stories_pour(c, it):
     """Story en plus du post (reglages.json « stories ») : par défaut les vidéos sur Instagram et Facebook.
     La musique est déjà dans la vidéo (les réseaux ne permettent pas d'ajouter leur musique par programme)."""
     st = CONF.get("stories", {"services": ["instagram", "facebook"], "types": ["video"]})
+    if "(CC BY" in f"{it.get('instagram')}{it.get('facebook')}":
+        return False  # musique à créditer dans la légende : une story n'en affiche pas
     return c["service"] in st.get("services", []) and it["kind"] in st.get("types", [])
 
 
